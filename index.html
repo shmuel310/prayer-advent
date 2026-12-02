@@ -1,0 +1,2060 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>2026 將臨期至聖誕日 · 青少年每日晨禱禮文</title>
+
+  <!-- Google Fonts: Noto Serif TC, Noto Sans TC, Cormorant Garamond, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#F8F6F2',
+            charcoal: '#242220',
+            advent: {
+              purple: '#4A2C5A',
+              purpleSoft: '#F1ECF5',
+              violet: '#A782C4',
+              rose: '#9E3A63',
+              roseSoft: '#FBF0F4',
+              roseDark: '#E082A8',
+              gold: '#B69148',
+              goldSoft: '#FAF5E9',
+              warmGold: '#D4AF6A',
+            },
+            obsidian: '#141218',
+            obsidianCard: '#1D1A23',
+            ivory: '#EDEAE4',
+          },
+          fontFamily: {
+            serifTC: ['"Noto Serif TC"', 'serif'],
+            sansTC: ['"Noto Sans TC"', 'sans-serif'],
+            hymn: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            ui: ['Inter', '"Noto Sans TC"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --liturgy-font-scale: 1;
+      --season-accent: #4A2C5A;
+      --season-accent-soft: #F1ECF5;
+    }
+
+    html.dark {
+      --season-accent: #A782C4;
+      --season-accent-soft: rgba(167, 130, 196, 0.16);
+    }
+
+    html[data-season="rose"] {
+      --season-accent: #9E3A63;
+      --season-accent-soft: #FBF0F4;
+    }
+    html.dark[data-season="rose"] {
+      --season-accent: #E082A8;
+      --season-accent-soft: rgba(224, 130, 168, 0.16);
+    }
+
+    html[data-season="gold"] {
+      --season-accent: #9E7423;
+      --season-accent-soft: #FAF5E9;
+    }
+    html.dark[data-season="gold"] {
+      --season-accent: #E5C170;
+      --season-accent-soft: rgba(229, 193, 112, 0.16);
+    }
+
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .liturgy-body {
+      font-size: calc(1.02rem * var(--liturgy-font-scale));
+      line-height: 1.85;
+    }
+
+    .scripture-text {
+      font-family: 'Noto Serif TC', serif;
+      font-size: calc(1.04rem * var(--liturgy-font-scale));
+      line-height: 1.95;
+    }
+
+    .hymn-lyrics {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: calc(1.22rem * var(--liturgy-font-scale));
+      line-height: 1.75;
+    }
+
+    .season-text {
+      color: var(--season-accent);
+    }
+    .season-bg {
+      background-color: var(--season-accent);
+    }
+    .season-soft-bg {
+      background-color: var(--season-accent-soft);
+    }
+    .season-border {
+      border-color: var(--season-accent);
+    }
+
+    /* Flickering Advent Candle Flame Animation */
+    @keyframes flicker {
+      0%, 100% { transform: scale(1) rotate(-1deg); opacity: 0.96; }
+      25% { transform: scale(1.05, 0.95) rotate(1.5deg); opacity: 1; }
+      50% { transform: scale(0.96, 1.05) rotate(-1.5deg); opacity: 0.92; }
+      75% { transform: scale(1.03, 0.98) rotate(1deg); opacity: 0.98; }
+    }
+
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.5; transform: scale(1); }
+      50% { opacity: 0.85; transform: scale(1.12); }
+    }
+
+    .candle-flame {
+      transform-origin: center bottom;
+      transform-box: fill-box;
+      animation: flicker 2.3s ease-in-out infinite;
+    }
+
+    .candle-glow {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: glowPulse 3s ease-in-out infinite;
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    section[id] { scroll-margin-top: 8.5rem; }
+
+    /* Verse number superscript */
+    .v-num {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.68em;
+      font-weight: 600;
+      vertical-align: super;
+      margin-right: 0.2rem;
+      opacity: 0.65;
+    }
+  </style>
+</head>
+
+<body class="bg-alabaster text-charcoal dark:bg-obsidian dark:text-ivory transition-colors duration-300 antialiased selection:bg-advent-purple/20 dark:selection:bg-advent-violet/30">
+
+  <!-- ==================== STICKY TOP UTILITY BAR ==================== -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-alabaster/92 dark:bg-obsidian/92 border-b border-charcoal/10 dark:border-ivory/10 transition-colors">
+    <div class="max-w-[660px] mx-auto px-3 sm:px-4 py-2 flex items-center justify-between gap-2">
+      <!-- Left: Compact Title -->
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="w-2.5 h-2.5 rounded-full season-bg shrink-0"></span>
+        <span class="font-serifTC font-bold text-sm sm:text-base truncate season-text">
+          將臨期每日晨禱
+        </span>
+      </div>
+
+      <!-- Right: Controls -->
+      <div class="flex items-center gap-1.5 shrink-0">
+        <!-- Calendar Modal Button -->
+        <button
+          id="btn-open-calendar"
+          type="button"
+          aria-label="開啟日期選單"
+          class="px-2.5 py-1 rounded-full text-xs font-ui font-medium border border-charcoal/15 dark:border-ivory/15 bg-white/70 dark:bg-obsidianCard/80 hover:bg-charcoal/5 dark:hover:bg-ivory/10 active:scale-95 transition flex items-center gap-1"
+        >
+          <svg class="w-3.5 h-3.5 season-text" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          <span class="hidden sm:inline">日曆</span>
+        </button>
+
+        <!-- Font size adjust -->
+        <div class="flex items-center rounded-full border border-charcoal/15 dark:border-ivory/15 bg-white/70 dark:bg-obsidianCard/80 overflow-hidden">
+          <button id="btn-font-dec" type="button" aria-label="縮小字體" class="px-2 py-1 text-xs font-ui font-medium hover:bg-charcoal/5 dark:hover:bg-ivory/10 active:scale-95 transition">A-</button>
+          <span class="w-px h-3.5 bg-charcoal/15 dark:bg-ivory/15"></span>
+          <button id="btn-font-inc" type="button" aria-label="放大字體" class="px-2 py-1 text-xs font-ui font-medium hover:bg-charcoal/5 dark:hover:bg-ivory/10 active:scale-95 transition">A+</button>
+        </div>
+
+        <!-- Terminology Toggle (SKH/Protestant vs Catholic) -->
+        <button
+          id="btn-term-toggle"
+          type="button"
+          title="切換禮文譯名（聖公會/新教 ↔ 天主教，不改動和合本聖經）"
+          class="px-2.5 py-1 rounded-full text-xs font-ui font-medium border season-border/30 season-soft-bg season-text hover:opacity-85 active:scale-95 transition"
+        >
+          聖公會/新教
+        </button>
+
+        <!-- Light/Dark Mode Toggle -->
+        <button
+          id="btn-theme-toggle"
+          type="button"
+          aria-label="切換深淺色模式"
+          class="p-1.5 rounded-full border border-charcoal/15 dark:border-ivory/15 bg-white/70 dark:bg-obsidianCard/80 hover:bg-charcoal/5 dark:hover:bg-ivory/10 active:scale-95 transition"
+        >
+          <svg id="icon-sun" class="w-4 h-4 hidden text-advent-warmGold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="icon-moon" class="w-4 h-4 season-text" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Horizontal 27-Day Date Strip -->
+    <div class="border-t border-charcoal/5 dark:border-ivory/5 bg-white/50 dark:bg-obsidianCard/50">
+      <div id="date-strip" class="max-w-[660px] mx-auto px-3 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT CONTAINER ==================== -->
+  <main class="max-w-[660px] mx-auto px-4 sm:px-6 pt-5 pb-28 space-y-12">
+
+    <!-- Device Local Time Auto-Switch Status Pill -->
+    <div class="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2 rounded-2xl bg-white/80 dark:bg-obsidianCard/80 border border-charcoal/10 dark:border-ivory/10 text-xs font-ui">
+      <div class="flex items-center gap-2 text-charcoal/75 dark:text-ivory/75">
+        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
+        <span id="local-time-status">正在偵測裝置日期…</span>
+      </div>
+      <button
+        id="btn-jump-today"
+        type="button"
+        class="px-2.5 py-1 rounded-full text-xs font-medium season-bg text-white dark:text-obsidian hover:opacity-90 active:scale-95 transition shrink-0"
+      >
+        今日
+      </button>
+    </div>
+
+    <!-- ==================== COVER / HEADER ==================== -->
+    <div class="text-center space-y-3.5 pt-1 pb-5 border-b border-advent-gold/25 dark:border-advent-warmGold/20">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full season-soft-bg season-text text-xs font-ui font-medium tracking-wide">
+        <span id="header-week-label">將臨期第一週</span>
+        <span class="opacity-40">·</span>
+        <span id="header-date-label">2026年11月29日（主日）</span>
+      </div>
+
+      <h1 id="header-day-title" class="font-serifTC text-2xl sm:text-3xl font-bold tracking-tight text-charcoal dark:text-ivory">
+        將臨期第一主日 · 醒寤之光
+      </h1>
+
+      <div class="flex flex-wrap items-center justify-center gap-2 pt-1 text-xs font-ui">
+        <span id="header-theme-pill" class="px-3 py-1 rounded-full bg-white dark:bg-obsidianCard border border-charcoal/10 dark:border-ivory/10 text-charcoal/80 dark:text-ivory/80">
+          主題：醒寤 · 從黑暗到光明
+        </span>
+        <span class="px-3 py-1 rounded-full bg-advent-goldSoft dark:bg-advent-warmGold/15 border border-advent-gold/25 dark:border-advent-warmGold/25 text-advent-gold dark:text-advent-warmGold font-medium">
+          每日晨禱 · 約 30 分鐘
+        </span>
+      </div>
+    </div>
+
+    <!-- ==================== SECTION 1: 召聚與點燭禮 ==================== -->
+    <section id="sec-1" class="space-y-6">
+      <div class="flex items-baseline justify-between border-b border-charcoal/15 dark:border-ivory/15 pb-2.5">
+        <h2 class="font-serifTC text-xl sm:text-2xl font-bold season-text">
+          一、召聚與點燭禮
+        </h2>
+        <span class="font-ui text-xs text-charcoal/55 dark:text-ivory/55">約 5 分鐘</span>
+      </div>
+
+      <!-- 1.1 Opening Hymn Container -->
+      <div id="opening-hymn-container"></div>
+
+      <!-- 1.2 Greeting -->
+      <div class="space-y-3.5 liturgy-body">
+        <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory pt-2">2. 問安啟應</h3>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p id="greeting-text">全能的<span data-term="god">上帝</span>將我們從黑暗的權勢中釋放出來，引領我們進入祂愛子榮耀的國度裏。願<span data-term="god">上帝</span>的恩惠和平安與你們同在。</p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">會眾</span>
+          <p class="font-medium text-charcoal dark:text-ivory">也與你同在。</p>
+        </div>
+      </div>
+
+      <!-- 1.3 Interactive 5-Candle Advent Wreath -->
+      <div class="space-y-4 liturgy-body pt-2">
+        <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">
+          3. 燃點將臨期聖燭
+          <span id="candle-subtitle" class="block sm:inline text-sm font-sansTC font-normal season-text sm:ml-1">（第一支紫色：舊約列祖之燭 · 醒寤）</span>
+        </h3>
+
+        <div class="rounded-2xl bg-white dark:bg-obsidianCard border border-charcoal/10 dark:border-ivory/10 p-5 flex flex-col items-center text-center shadow-sm">
+          <button
+            id="wreath-trigger"
+            type="button"
+            aria-pressed="false"
+            class="group relative flex flex-col items-center focus:outline-none cursor-pointer p-1 rounded-2xl transition active:scale-[0.98] w-full max-w-[340px]"
+          >
+            <svg id="advent-wreath-svg" viewBox="0 0 320 175" class="w-full h-auto overflow-visible">
+              <defs>
+                <radialGradient id="flameGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.9" />
+                  <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.3" />
+                  <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="gradPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#3B2149" />
+                  <stop offset="45%" stop-color="#5E3875" />
+                  <stop offset="100%" stop-color="#341C41" />
+                </linearGradient>
+                <linearGradient id="gradRose" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#8A2F54" />
+                  <stop offset="45%" stop-color="#C25581" />
+                  <stop offset="100%" stop-color="#7D294B" />
+                </linearGradient>
+                <linearGradient id="gradWhite" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#E5E0D5" />
+                  <stop offset="45%" stop-color="#FFFFFF" />
+                  <stop offset="100%" stop-color="#D8D1C2" />
+                </linearGradient>
+              </defs>
+
+              <!-- Wreath Base Ring -->
+              <ellipse cx="160" cy="148" rx="132" ry="20" fill="none" stroke="currentColor" stroke-width="11" class="text-emerald-900/20 dark:text-emerald-400/20" />
+              <ellipse cx="160" cy="148" rx="124" ry="15" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 5" class="text-advent-gold/60 dark:text-advent-warmGold/55" />
+
+              <!-- 5 Candles injected by JS for crisp state updates -->
+              <g id="wreath-candles-layer"></g>
+            </svg>
+
+            <span id="wreath-status-badge" class="mt-2 inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-ui font-medium season-soft-bg season-text transition">
+              點擊燃點本週聖燭
+            </span>
+          </button>
+          <p id="wreath-caption" class="text-xs font-ui text-charcoal/55 dark:text-ivory/55 mt-2">
+            本週燃點：1 支紫色聖燭（醒寤）
+          </p>
+        </div>
+
+        <!-- Weekly Candle Prayer -->
+        <div id="candle-prayer-block" class="space-y-3.5"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: 懺悔與祝文 ==================== -->
+    <section id="sec-2" class="space-y-6">
+      <div class="flex items-baseline justify-between border-b border-charcoal/15 dark:border-ivory/15 pb-2.5">
+        <h2 class="font-serifTC text-xl sm:text-2xl font-bold season-text">
+          二、懺悔與祝文
+        </h2>
+        <span class="font-ui text-xs text-charcoal/55 dark:text-ivory/55">約 5 分鐘</span>
+      </div>
+
+      <!-- 2.1 Advent Preface Responsive -->
+      <div class="space-y-3.5 liturgy-body">
+        <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">
+          1. 將臨期序文啟應
+          <span class="block sm:inline text-xs font-sansTC font-normal text-charcoal/60 dark:text-ivory/60 sm:ml-1">（節錄自香港聖公會《諸天啊，要如甘霖傾盤而降》）</span>
+        </h3>
+
+        <div class="p-4 rounded-2xl border-l-4 border-advent-gold dark:border-advent-warmGold bg-advent-goldSoft/70 dark:bg-advent-warmGold/15 shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold text-advent-gold dark:text-advent-warmGold mb-1">全體（重句）</span>
+          <p class="font-medium text-charcoal dark:text-ivory">諸天啊，要如甘霖傾盤而降，雲要降下公義。</p>
+        </div>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>我們都如不潔淨的人，我們如葉子漸漸枯乾，罪孽像風把我們吹走。</p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 border-advent-gold dark:border-advent-warmGold bg-advent-goldSoft/70 dark:bg-advent-warmGold/15 shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold text-advent-gold dark:text-advent-warmGold mb-1">全體（重句）</span>
+          <p class="font-medium text-charcoal dark:text-ivory">諸天啊，要如甘霖傾盤而降，雲要降下公義。</p>
+        </div>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>上主說：「要安慰，安慰我的百姓，我的救恩必不遲延。不要害怕！我必幫助你。因為我是上主——你的<span data-term="god">上帝</span>、你的救贖主。」</p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 border-advent-gold dark:border-advent-warmGold bg-advent-goldSoft/70 dark:bg-advent-warmGold/15 shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold text-advent-gold dark:text-advent-warmGold mb-1">全體（重句）</span>
+          <p class="font-medium text-charcoal dark:text-ivory">諸天啊，要如甘霖傾盤而降，雲要降下公義。</p>
+        </div>
+      </div>
+
+      <!-- 2.2 Confession -->
+      <div class="space-y-3.5 liturgy-body pt-2">
+        <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">2. 認罪與求憐憫</h3>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>主再來的時候，祂要暴露藏在黑暗中的隱祕，揭發人心裏的動機。現在讓我們承認對<span data-term="god">上帝</span>和友鄰的過錯。</p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory">
+            最慈悲的<span data-term="god">上帝</span>，我們承認在思想、言語和行為上，常常得罪了祢；應做的不做，不應做的反去做。我們沒有盡心愛祢，也沒有愛人如己。現在我們痛心懊悔，求祢憐憫我們，為了聖子耶穌基督，饒恕我們的以往，扶助我們的現在，引導我們的將來，使我們樂意遵行祢的旨意，歸榮耀給祢的聖名。<span data-term="amen">阿們</span>。
+          </p>
+        </div>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>願全能的<span data-term="god">上帝</span>憐憫我們，藉着我們的主耶穌基督，饒恕我們所犯的罪，增加我們行善的力量，並藉<span data-term="spirit">聖靈</span>的大能，保守我們進入永生。</p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory"><span data-term="amen">阿們</span>。</p>
+        </div>
+      </div>
+
+      <!-- 2.3 Weekly Collect -->
+      <div class="space-y-3.5 liturgy-body pt-2">
+        <h3 id="collect-title" class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">3. 將臨期第一週祝文</h3>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>我們要祈禱。<span class="text-sm text-charcoal/55 dark:text-ivory/55">（靜默片刻）</span></p>
+          <p id="collect-text"></p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory"><span data-term="amen">阿們</span>。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: 聖道與默想 ==================== -->
+    <section id="sec-3" class="space-y-6">
+      <div class="flex items-baseline justify-between border-b border-charcoal/15 dark:border-ivory/15 pb-2.5">
+        <h2 class="font-serifTC text-xl sm:text-2xl font-bold season-text">
+          三、聖道與默想
+        </h2>
+        <span class="font-ui text-xs text-charcoal/55 dark:text-ivory/55">約 11 分鐘 · 會眾坐下</span>
+      </div>
+
+      <!-- Lectionary Track Switcher (PCUSA BCW vs RCL Daily) -->
+      <div class="rounded-2xl bg-white dark:bg-obsidianCard border border-charcoal/10 dark:border-ivory/10 p-3.5 space-y-2.5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-xs font-ui font-semibold text-charcoal/70 dark:text-ivory/70">
+            經課表選擇（PCUSA 2026）
+          </span>
+          <span class="text-[11px] font-ui text-emerald-700 dark:text-emerald-400 font-medium">
+            聖經經文：新標點和合本 (CUV) · 即時載入
+          </span>
+        </div>
+        <div class="grid grid-cols-2 gap-1.5 p-1 rounded-xl bg-alabaster dark:bg-obsidian">
+          <button
+            id="btn-track-bcw"
+            type="button"
+            class="py-2 px-2.5 rounded-lg text-xs font-ui font-medium transition"
+          >
+            PCUSA 兩年每日經課 (BCW)
+          </button>
+          <button
+            id="btn-track-rcl"
+            type="button"
+            class="py-2 px-2.5 rounded-lg text-xs font-ui font-medium transition"
+          >
+            修訂通用每日經課 (RCL)
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Daily Scripture Cards Container -->
+      <div id="scripture-container" class="space-y-6">
+        <!-- Populated dynamically via Bolls API (CUNP) -->
+      </div>
+
+      <!-- 3.4 Silent Reflection & 2:00 Timer -->
+      <div class="space-y-4 liturgy-body pt-2">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">靜默與反思（約 5 分鐘）</h3>
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-ui bg-charcoal/10 text-charcoal/75 dark:bg-ivory/10 dark:text-ivory/75">會眾坐下</span>
+        </div>
+
+        <div class="rounded-2xl bg-white dark:bg-obsidianCard border border-charcoal/10 dark:border-ivory/10 p-5 sm:p-6 space-y-5 shadow-sm">
+          <div class="space-y-3">
+            <p class="text-xs font-ui font-semibold uppercase tracking-wider text-advent-gold dark:text-advent-warmGold">
+              今日靜默反思問題 · Daily Reflection
+            </p>
+            <ol id="reflection-questions" class="list-decimal list-outside pl-5 space-y-2.5 text-charcoal/90 dark:text-ivory/90">
+              <!-- Populated per day -->
+            </ol>
+          </div>
+
+          <!-- 2:00 Silent Reflection Timer -->
+          <div class="rounded-2xl bg-alabaster dark:bg-obsidian border border-charcoal/10 dark:border-ivory/10 p-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-center sm:text-left">
+              <p class="text-xs font-ui text-charcoal/60 dark:text-ivory/60">靜默計時器 · Silent Timer</p>
+              <div id="timer-display" class="font-ui text-3xl font-semibold tracking-wider season-text mt-0.5 tabular-nums">
+                02:00
+              </div>
+              <p id="timer-status" class="text-xs font-ui text-advent-gold dark:text-advent-warmGold hidden mt-0.5">
+                靜默時間結束，請預備分享
+              </p>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <button
+                id="btn-timer-toggle"
+                type="button"
+                class="px-4 py-2 rounded-xl text-sm font-ui font-medium season-bg text-white dark:text-obsidian hover:opacity-90 active:scale-95 transition"
+              >
+                開始靜默
+              </button>
+              <button
+                id="btn-timer-reset"
+                type="button"
+                class="px-3.5 py-2 rounded-xl text-sm font-ui font-medium border border-charcoal/15 dark:border-ivory/15 hover:bg-charcoal/5 dark:hover:bg-ivory/10 active:scale-95 transition"
+              >
+                重設
+              </button>
+            </div>
+          </div>
+
+          <p class="text-xs font-ui text-charcoal/60 dark:text-ivory/60 leading-relaxed">
+            靜默 2 分鐘後，由主禮作 3 分鐘總結或邀請 1 至 2 位青少年簡短分享。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: 回應與代禱 ==================== -->
+    <section id="sec-4" class="space-y-6">
+      <div class="flex items-baseline justify-between border-b border-charcoal/15 dark:border-ivory/15 pb-2.5">
+        <h2 class="font-serifTC text-xl sm:text-2xl font-bold season-text">
+          四、回應與代禱
+        </h2>
+        <span class="font-ui text-xs text-charcoal/55 dark:text-ivory/55">約 6 分鐘</span>
+      </div>
+
+      <!-- 4.1 Response Hymn Container -->
+      <div id="response-hymn-container"></div>
+
+      <!-- 4.2 Prayers of the People -->
+      <div class="space-y-3.5 liturgy-body pt-2">
+        <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">2. 會眾啟應代禱</h3>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>信心與盼望的主，當我們在將臨期中迎接新一天的開始，我們感謝祢藉愛子耶穌基督賜予生命和亮光。求主聆聽我們的禱告。</p>
+        </div>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium bg-advent-gold/15 text-advent-gold dark:bg-advent-warmGold/20 dark:text-advent-warmGold">代禱員</span>
+          <p>盼望之主，我們為教會及這群青少年祈禱。求祢激發我們的心志，使我們在將臨期間透過禱告、讀經與彼此服事，切實履行正義，預備身心迎接基督。主，求祢憐憫。</p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory">垂聽我們的禱告。</p>
+        </div>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium bg-advent-gold/15 text-advent-gold dark:bg-advent-warmGold/20 dark:text-advent-warmGold">代禱員</span>
+          <p>盼望之主，我們將世界的困苦呈獻給祢。求祢以臉光照亮活在戰火、貧窮與焦慮中的人們，並在陷入絕望之際，賜予真正的盼望與和平。主，求祢憐憫。</p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory">垂聽我們的禱告。</p>
+        </div>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium bg-advent-gold/15 text-advent-gold dark:bg-advent-warmGold/20 dark:text-advent-warmGold">代禱員</span>
+          <p>盼望之主，我們為身邊身心靈受困苦、孤單或對未來感到恐懼的同學、朋友及家人禱告。求祢使受傷者得醫治，孤單者得陪伴，並激發我們成為他人的鄰舍。主，求祢憐憫。</p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory">垂聽我們的禱告。</p>
+        </div>
+
+        <p class="text-xs font-ui text-center py-2 px-4 rounded-xl bg-charcoal/5 dark:bg-ivory/5 text-charcoal/65 dark:text-ivory/65">
+          指示：靜默片刻，為個人今天要面對的挑戰默禱。
+        </p>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>恩慈的天父，</p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory">求祢因祢的聖子我們的救主耶穌基督，悅納我們的禱告。<span data-term="amen">阿們</span>。</p>
+        </div>
+      </div>
+
+      <!-- 4.3 The Lord's Prayer -->
+      <div class="space-y-3.5 liturgy-body pt-2">
+        <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">3. 主禱文</h3>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>現在遵照我們救主基督的教訓，我們同聲禱告：</p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory">
+            我們在天上的父，願祢的名被尊為聖，願祢的國降臨，願祢的旨意行在地上，如同行在天上。我們日用的飲食，今天賜給我們。饒恕我們的罪，如同我們饒恕得罪我們的人。不叫我們遇見試探，拯救我們脫離凶惡。因為國度、權柄、榮耀，都是祢的，從現在直到永遠。<span data-term="amen">阿們</span>。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: 平安與差遣 ==================== -->
+    <section id="sec-5" class="space-y-6">
+      <div class="flex items-baseline justify-between border-b border-charcoal/15 dark:border-ivory/15 pb-2.5">
+        <h2 class="font-serifTC text-xl sm:text-2xl font-bold season-text">
+          五、平安與差遣
+        </h2>
+        <span class="font-ui text-xs text-charcoal/55 dark:text-ivory/55">約 3 分鐘</span>
+      </div>
+
+      <!-- 5.1 The Peace (Verbatim CUV Luke 1:78-79) -->
+      <div class="space-y-3.5 liturgy-body">
+        <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">1. 平安禮</h3>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>因我們上帝憐憫的心腸，叫清晨的日光從高天臨到我們，要照亮坐在黑暗中死蔭裡的人，把我們的腳引到平安的路上。願主的平安常與你們同在。</p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory">也與你的心靈同在。</p>
+        </div>
+
+        <p class="text-xs font-ui text-center py-2 px-4 rounded-xl bg-charcoal/5 dark:bg-ivory/5 text-charcoal/65 dark:text-ivory/65">
+          指示：眾人彼此點頭或握手互祝平安。
+        </p>
+      </div>
+
+      <!-- 5.2 Solemn Advent Blessing -->
+      <div class="space-y-3.5 liturgy-body pt-2">
+        <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">2. 三重啟應祝福</h3>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>我們相信天父的獨生子已降臨人間，同時期待祂光榮的再來。願全能仁慈的<span data-term="god">上帝</span>，因祂聖子的來臨，光照我們，並以豐厚的恩寵，聖化我們。</p>
+        </div>
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory"><span data-term="amen">阿們</span>。</p>
+        </div>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>願<span data-term="god">上帝</span>在我們塵世的賽程中，堅固我們的信德，使我們在望德中常懷歡樂，並以愛德結出美果。</p>
+        </div>
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory"><span data-term="amen">阿們</span>。</p>
+        </div>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>願公義的太陽——基督照耀我們，驅散前路的黑暗；願全能的<span data-term="god">上帝</span>，聖父、聖子、<span data-term="spirit">聖靈</span>，賜福並保護我們，直到永遠。</p>
+        </div>
+        <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold season-text mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory"><span data-term="amen">阿們</span>。</p>
+        </div>
+      </div>
+
+      <!-- 5.3 Dismissal -->
+      <div class="space-y-3.5 liturgy-body pt-2">
+        <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">3. 差遣</h3>
+
+        <div class="space-y-1.5">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+          <p>我們要平平安安地去敬愛主、服事主。</p>
+        </div>
+
+        <div class="p-4 rounded-2xl border-l-4 border-advent-gold dark:border-advent-warmGold bg-advent-goldSoft/70 dark:bg-advent-warmGold/15 shadow-sm">
+          <span class="inline-block text-xs font-ui font-bold text-advent-gold dark:text-advent-warmGold mb-1">全體</span>
+          <p class="font-medium text-charcoal dark:text-ivory">奉基督的名。<span data-term="amen">阿們</span>。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="pt-6 border-t border-charcoal/10 dark:border-ivory/10 text-center space-y-2">
+      <p class="text-xs font-ui text-charcoal/55 dark:text-ivory/55 leading-relaxed">
+        聖經經文：新標點和合本 (CUV / Bolls Bible API)｜每日經課表：PCUSA 2026 Daily Readings (BCW Year 1 &amp; RCL Year B)｜禮文參考：香港聖公會《將臨期崇拜禮文》及聖約翰座堂、天主教香港教區｜英文聖詩：Reawaken Hymns.
+      </p>
+    </footer>
+  </main>
+
+  <!-- ==================== STICKY BOTTOM NAVIGATION ==================== -->
+  <nav
+    aria-label="禮儀章節導覽"
+    class="fixed bottom-0 inset-x-0 z-40 backdrop-blur-md bg-alabaster/92 dark:bg-obsidian/92 border-t border-charcoal/10 dark:border-ivory/10 pb-[env(safe-area-inset-bottom)]"
+  >
+    <div class="max-w-[660px] mx-auto px-3 py-2 flex items-center justify-between gap-1.5 overflow-x-auto no-scrollbar">
+      <a href="#sec-1" data-nav="sec-1" class="nav-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-ui font-medium transition">一、召聚</a>
+      <a href="#sec-2" data-nav="sec-2" class="nav-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-ui font-medium transition">二、懺悔</a>
+      <a href="#sec-3" data-nav="sec-3" class="nav-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-ui font-medium transition">三、聖道</a>
+      <a href="#sec-4" data-nav="sec-4" class="nav-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-ui font-medium transition">四、回應</a>
+      <a href="#sec-5" data-nav="sec-5" class="nav-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-ui font-medium transition">五、差遣</a>
+    </div>
+  </nav>
+
+  <!-- ==================== CALENDAR MODAL ==================== -->
+  <div id="calendar-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/50 backdrop-blur-xs p-0 sm:p-4">
+    <div class="w-full max-w-md max-h-[85vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl bg-alabaster dark:bg-obsidianCard border border-charcoal/10 dark:border-ivory/10 p-5 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between border-b border-charcoal/10 dark:border-ivory/10 pb-3">
+        <div>
+          <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">選擇靈修日期</h3>
+          <p class="text-xs font-ui text-charcoal/60 dark:text-ivory/60">2026年11月29日 – 12月25日（共27天）</p>
+        </div>
+        <button id="btn-close-calendar" type="button" aria-label="關閉日曆" class="p-2 rounded-full hover:bg-charcoal/10 dark:hover:bg-ivory/10 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div id="calendar-grid-body" class="space-y-4">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT APPLICATION ==================== -->
+  <script>
+    (function () {
+      // =========================================================================
+      // 1. BIBLE BOOK METADATA (Bolls API Book IDs 1..66 + Traditional Chinese)
+      // =========================================================================
+      const BOOKS = {
+        'Gen': { id: 1, zh: '創世記' }, 'Exod': { id: 2, zh: '出埃及記' }, 'Lev': { id: 3, zh: '利未記' },
+        'Num': { id: 4, zh: '民數記' }, 'Deut': { id: 5, zh: '申命記' }, 'Josh': { id: 6, zh: '約書亞記' },
+        'Judg': { id: 7, zh: '士師記' }, 'Ruth': { id: 8, zh: '路得記' }, '1 Sam': { id: 9, zh: '撒母耳記上' },
+        '2 Sam': { id: 10, zh: '撒母耳記下' }, '1 Kgs': { id: 11, zh: '列王紀上' }, '2 Kgs': { id: 12, zh: '列王紀下' },
+        '1 Chr': { id: 13, zh: '歷代志上' }, '2 Chr': { id: 14, zh: '歷代志下' }, 'Ezra': { id: 15, zh: '以斯拉記' },
+        'Neh': { id: 16, zh: '尼希米記' }, 'Esth': { id: 17, zh: '以斯帖記' }, 'Job': { id: 18, zh: '約伯記' },
+        'Ps': { id: 19, zh: '詩篇' }, 'Prov': { id: 20, zh: '箴言' }, 'Eccl': { id: 21, zh: '傳道書' },
+        'Song': { id: 22, zh: '雅歌' }, 'Isa': { id: 23, zh: '以賽亞書' }, 'Jer': { id: 24, zh: '耶利米書' },
+        'Lam': { id: 25, zh: '耶利米哀歌' }, 'Ezek': { id: 26, zh: '以西結書' }, 'Dan': { id: 27, zh: '但以理書' },
+        'Hos': { id: 28, zh: '何西阿書' }, 'Joel': { id: 29, zh: '約珥書' }, 'Amos': { id: 30, zh: '阿摩司書' },
+        'Obad': { id: 31, zh: '俄巴底亞書' }, 'Jonah': { id: 32, zh: '約拿書' }, 'Mic': { id: 33, zh: '彌迦書' },
+        'Nah': { id: 34, zh: '那鴻書' }, 'Hab': { id: 35, zh: '哈巴谷書' }, 'Zeph': { id: 36, zh: '西番雅書' },
+        'Hag': { id: 37, zh: '哈該書' }, 'Zech': { id: 38, zh: '撒迦利亞書' }, 'Mal': { id: 39, zh: '瑪拉基書' },
+        'Matt': { id: 40, zh: '馬太福音' }, 'Mark': { id: 41, zh: '馬可福音' }, 'Luke': { id: 42, zh: '路加福音' },
+        'John': { id: 43, zh: '約翰福音' }, 'Acts': { id: 44, zh: '使徒行傳' }, 'Rom': { id: 45, zh: '羅馬書' },
+        '1 Cor': { id: 46, zh: '哥林多前書' }, '2 Cor': { id: 47, zh: '哥林多後書' }, 'Gal': { id: 48, zh: '加拉太書' },
+        'Eph': { id: 49, zh: '以弗所書' }, 'Phil': { id: 50, zh: '腓立比書' }, 'Col': { id: 51, zh: '歌羅西書' },
+        '1 Thess': { id: 52, zh: '帖撒羅尼迦前書' }, '2 Thess': { id: 53, zh: '帖撒羅尼迦後書' },
+        '1 Tim': { id: 54, zh: '提摩太前書' }, '2 Tim': { id: 55, zh: '提摩太後書' }, 'Titus': { id: 56, zh: '提多書' },
+        'Phlm': { id: 57, zh: '腓利門書' }, 'Heb': { id: 58, zh: '希伯來書' }, 'Jas': { id: 59, zh: '雅各書' },
+        '1 Pet': { id: 60, zh: '彼得前書' }, '2 Pet': { id: 61, zh: '彼得後書' }, '1 John': { id: 62, zh: '約翰一書' },
+        '2 John': { id: 63, zh: '約翰二書' }, '3 John': { id: 64, zh: '約翰三書' }, 'Jude': { id: 65, zh: '猶大書' },
+        'Rev': { id: 66, zh: '啟示錄' }
+      };
+
+      // =========================================================================
+      // 2. VERIFIED REAWAKEN HYMNS LIBRARY (YouTube IDs + Full English Lyrics)
+      // =========================================================================
+      const HYMNS = {
+        emmanuel: {
+          title: 'O Come, O Come, Emmanuel',
+          ytId: 'xQP0JsxEdPo',
+          artist: 'Reawaken Hymns',
+          note: '會眾站立跟唱（若時間緊湊，可唱第 1、3 節）',
+          stanzas: [
+            { label: 'Verse 1', text: "O come, O come, Emmanuel,\nAnd ransom captive Israel,\nThat mourns in lowly exile here,\nUntil the Son of God appears." },
+            { label: 'Refrain', isRefrain: true, text: "Rejoice! Rejoice! Emmanuel\nShall come to thee, O Israel." },
+            { label: 'Verse 2', text: "O come, Thou Rod of Jesse, free\nThine own from Satan's tyranny;\nFrom depths of hell Thy people save,\nAnd give them victory o'er the grave." },
+            { label: 'Verse 3', text: "O come, Thou Dayspring, from on high,\nAnd cheer us by Thy drawing nigh;\nDisperse the gloomy clouds of night,\nAnd death's dark shadows put to flight." }
+          ]
+        },
+        longExpected: {
+          title: 'Come, Thou Long Expected Jesus',
+          ytId: 'pFloWX1yuyQ',
+          artist: 'Reawaken Hymns',
+          note: '會眾站立，同唱全首',
+          stanzas: [
+            { label: 'Verse 1', text: "Come, Thou long expected Jesus,\nBorn to set Thy people free;\nFrom our fears and sins release us,\nLet us find our rest in Thee.\nIsrael's strength and consolation,\nHope of all the earth Thou art;\nDear desire of every nation,\nJoy of every longing heart." },
+            { label: 'Verse 2', text: "Born Thy people to deliver,\nBorn a child and yet a King,\nBorn to reign in us forever,\nNow Thy gracious kingdom bring.\nBy Thine own eternal Spirit\nRule in all our hearts alone;\nBy Thine all sufficient merit,\nRaise us to Thy glorious throne." }
+          ]
+        },
+        loHowARose: {
+          title: "Lo, How a Rose E'er Blooming",
+          ytId: '52-apyAXa3k',
+          artist: 'Reawaken Hymns',
+          note: '會眾站立，預備心靈迎接先知應許的彌賽亞',
+          stanzas: [
+            { label: 'Verse 1', text: "Lo, how a Rose e'er blooming\nFrom tender stem hath sprung!\nOf Jesse's lineage coming,\nAs men of old have sung.\nIt came, a floweret bright,\nAmid the cold of winter,\nWhen half spent was the night." },
+            { label: 'Verse 2', text: "Isaiah 'twas foretold it,\nThe Rose I have in mind,\nWith Mary we behold it,\nThe virgin mother kind.\nTo show God's love aright,\nShe bore to men a Savior,\nWhen half spent was the night." },
+            { label: 'Verse 3', text: "O Flower, whose fragrance tender\nWith sweetness fills the air,\nDispel with glorious splendor\nThe darkness everywhere;\nTrue man, yet very God,\nFrom sin and death now save us,\nAnd share our every load." }
+          ]
+        },
+        midnightClear: {
+          title: 'It Came Upon the Midnight Clear',
+          ytId: 'HusH56d-Omw',
+          artist: 'Reawaken Hymns',
+          note: '會眾站立，為世界祈求平安',
+          stanzas: [
+            { label: 'Verse 1', text: "It came upon the midnight clear,\nThat glorious song of old,\nFrom angels bending near the earth\nTo touch their harps of gold:\n\"Peace on the earth, good will to men,\nFrom heaven's all-gracious King.\"\nThe world in solemn stillness lay,\nTo hear the angels sing." },
+            { label: 'Verse 2', text: "Still through the cloven skies they come\nWith peaceful wings unfurled,\nAnd still their heavenly music floats\nO'er all the weary world;\nAbove its sad and lowly plains,\nThey bend on hovering wing,\nAnd ever o'er its Babel sounds\nThe blessed angels sing." },
+            { label: 'Verse 3', text: "For lo! the days are hastening on,\nBy prophet bards foretold,\nWhen with the ever-circling years\nComes round the age of gold;\nWhen peace shall over all the earth\nIts ancient splendors fling,\nAnd the whole world send back the song\nWhich now the angels sing." }
+          ]
+        },
+        royalDavidsCity: {
+          title: "Once in Royal David's City",
+          ytId: 'OjWyBq_SeUI',
+          artist: 'Reawaken Hymns',
+          note: '會眾站立，默想基督降卑的恩典',
+          stanzas: [
+            { label: 'Verse 1', text: "Once in royal David's city\nStood a lowly cattle shed,\nWhere a mother laid her Baby\nIn a manger for His bed:\nMary was that mother mild,\nJesus Christ her little Child." },
+            { label: 'Verse 2', text: "He came down to earth from heaven,\nWho is God and Lord of all,\nAnd His shelter was a stable,\nAnd His cradle was a stall;\nWith the poor, and mean, and lowly,\nLived on earth our Savior holy." },
+            { label: 'Verse 3', text: "And our eyes at last shall see Him,\nThrough His own redeeming love;\nFor that Child so dear and gentle\nIs our Lord in heaven above,\nAnd He leads His children on\nTo the place where He is gone." }
+          ]
+        },
+        godRestYouMerry: {
+          title: 'God Rest You Merry, Gentlemen',
+          ytId: 'o0grjzmVKBM',
+          artist: 'Reawaken Hymns',
+          note: '喜樂主日週 · 會眾站立，以喜樂的心頌唱',
+          stanzas: [
+            { label: 'Verse 1', text: "God rest you merry, gentlemen,\nLet nothing you dismay,\nRemember Christ our Savior\nWas born on Christmas Day,\nTo save us all from Satan's power\nWhen we were gone astray." },
+            { label: 'Refrain', isRefrain: true, text: "O tidings of comfort and joy, comfort and joy,\nO tidings of comfort and joy." },
+            { label: 'Verse 2', text: "From God our heavenly Father\nA blessed angel came;\nAnd unto certain shepherds\nBrought tidings of the same:\nHow that in Bethlehem was born\nThe Son of God by name." },
+            { label: 'Verse 3', text: "Now to the Lord sing praises,\nAll you within this place,\nAnd with true love and brotherhood\nEach other now embrace;\nThis holy tide of Christmas\nAll other doth deface." }
+          ]
+        },
+        angelsWeHaveHeard: {
+          title: 'Angels We Have Heard on High',
+          ytId: '2_193hig7tw',
+          artist: 'Reawaken Hymns',
+          note: '會眾站立，同聲高唱 Gloria',
+          stanzas: [
+            { label: 'Verse 1', text: "Angels we have heard on high\nSweetly singing o'er the plains,\nAnd the mountains in reply\nEchoing their joyous strains." },
+            { label: 'Refrain', isRefrain: true, text: "Gloria in excelsis Deo!\nGloria in excelsis Deo!" },
+            { label: 'Verse 2', text: "Shepherds, why this jubilee?\nWhy your joyous strains prolong?\nWhat the gladsome tidings be\nWhich inspire your heavenly song?" },
+            { label: 'Verse 3', text: "Come to Bethlehem and see\nHim whose birth the angels sing;\nCome, adore on bended knee\nChrist the Lord, the newborn King." }
+          ]
+        },
+        harkTheHerald: {
+          title: 'Hark! The Herald Angels Sing',
+          ytId: '3P97yj-f4sc',
+          artist: 'Reawaken Hymns',
+          note: '會眾站立，頌讚道成肉身的新生王',
+          stanzas: [
+            { label: 'Verse 1', text: "Hark! the herald angels sing,\n\"Glory to the newborn King:\nPeace on earth, and mercy mild,\nGod and sinners reconciled!\"\nJoyful, all ye nations, rise,\nJoin the triumph of the skies;\nWith th'angelic host proclaim,\n\"Christ is born in Bethlehem!\"" },
+            { label: 'Refrain', isRefrain: true, text: "Hark! the herald angels sing,\n\"Glory to the newborn King.\"" },
+            { label: 'Verse 2', text: "Christ, by highest heaven adored,\nChrist, the everlasting Lord,\nLate in time behold Him come,\nOffspring of the Virgin's womb.\nVeiled in flesh the Godhead see;\nHail th'incarnate Deity,\nPleased as man with men to dwell,\nJesus, our Emmanuel!" }
+          ]
+        },
+        littleTown: {
+          title: 'O Little Town of Bethlehem',
+          ytId: 'xVjpzUgrIdM',
+          artist: 'Reawaken Hymns',
+          note: '會眾站立，靜候以馬內利降臨人心',
+          stanzas: [
+            { label: 'Verse 1', text: "O little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight." },
+            { label: 'Verse 2', text: "How silently, how silently,\nThe wondrous gift is given!\nSo God imparts to human hearts\nThe blessings of His heaven.\nNo ear may hear His coming,\nBut in this world of sin,\nWhere meek souls will receive Him still,\nThe dear Christ enters in." },
+            { label: 'Verse 3', text: "O holy Child of Bethlehem,\nDescend to us, we pray;\nCast out our sin and enter in,\nBe born in us today.\nWe hear the Christmas angels\nThe great glad tidings tell;\nO come to us, abide with us,\nOur Lord Emmanuel!" }
+          ]
+        },
+        whatChildIsThis: {
+          title: 'What Child Is This',
+          ytId: '99eoQglyMpU',
+          artist: 'Reawaken Hymns',
+          note: '會眾站立，向聖嬰基督獻上敬拜',
+          stanzas: [
+            { label: 'Verse 1', text: "What Child is this, who, laid to rest,\nOn Mary's lap is sleeping?\nWhom angels greet with anthems sweet,\nWhile shepherds watch are keeping?" },
+            { label: 'Refrain', isRefrain: true, text: "This, this is Christ the King,\nWhom shepherds guard and angels sing:\nHaste, haste to bring Him laud,\nThe Babe, the Son of Mary." },
+            { label: 'Verse 2', text: "Why lies He in such mean estate\nWhere ox and ass are feeding?\nGood Christian, fear: for sinners here\nThe silent Word is pleading." },
+            { label: 'Verse 3', text: "So bring Him incense, gold, and myrrh,\nCome, peasant, king, to own Him;\nThe King of kings salvation brings,\nLet loving hearts enthrone Him." }
+          ]
+        },
+        firstNoel: {
+          title: 'The First Noel',
+          ytId: 'LnN27CB9h9s',
+          artist: 'Reawaken Hymns',
+          note: '會眾站立，頌讚真光照耀世界',
+          stanzas: [
+            { label: 'Verse 1', text: "The first Noel the angel did say\nWas to certain poor shepherds in fields as they lay;\nIn fields where they lay keeping their sheep,\nOn a cold winter's night that was so deep." },
+            { label: 'Refrain', isRefrain: true, text: "Noel, Noel, Noel, Noel,\nBorn is the King of Israel." },
+            { label: 'Verse 2', text: "They looked up and saw a star\nShining in the east, beyond them far;\nAnd to the earth it gave great light,\nAnd so it continued both day and night." }
+          ]
+        },
+        silentNight: {
+          title: 'Silent Night',
+          ytId: 'z7jYvmY6Gfk',
+          artist: 'Reawaken Hymns',
+          note: '聖誕前夕 · 會眾站立，在靜謐中迎接真光',
+          stanzas: [
+            { label: 'Verse 1', text: "Silent night, holy night!\nAll is calm, all is bright\nRound yon virgin mother and Child.\nHoly Infant, so tender and mild,\nSleep in heavenly peace,\nSleep in heavenly peace." },
+            { label: 'Verse 2', text: "Silent night, holy night!\nShepherds quake at the sight;\nGlories stream from heaven afar,\nHeavenly hosts sing Alleluia!\nChrist the Savior is born,\nChrist the Savior is born!" },
+            { label: 'Verse 3', text: "Silent night, holy night!\nSon of God, love's pure light;\nRadiant beams from Thy holy face\nWith the dawn of redeeming grace,\nJesus, Lord, at Thy birth,\nJesus, Lord, at Thy birth." }
+          ]
+        },
+        oHolyNight: {
+          title: 'O Holy Night',
+          ytId: 'xrWX2RzjYlw',
+          artist: 'Reawaken Hymns',
+          note: '聖誕前夕回應詩 · 敬拜救主降生',
+          stanzas: [
+            { label: 'Verse 1', text: "O holy night! The stars are brightly shining,\nIt is the night of the dear Savior's birth.\nLong lay the world in sin and error pining,\nTill He appeared and the soul felt its worth.\nA thrill of hope, the weary world rejoices,\nFor yonder breaks a new and glorious morn." },
+            { label: 'Refrain', isRefrain: true, text: "Fall on your knees! O hear the angel voices!\nO night divine, O night when Christ was born!\nO night divine, O night, O night divine!" },
+            { label: 'Verse 2', text: "Truly He taught us to love one another;\nHis law is love and His gospel is peace.\nChains shall He break for the slave is our brother;\nAnd in His name all oppression shall cease.\nSweet hymns of joy in grateful chorus raise we,\nLet all within us praise His holy name." }
+          ]
+        },
+        oComeAllYeFaithful: {
+          title: 'O Come, All Ye Faithful',
+          ytId: 'Nu48M8kHMkk',
+          artist: 'Reawaken Hymns',
+          note: '救主聖誕日 · 會眾站立歡呼敬拜',
+          stanzas: [
+            { label: 'Verse 1', text: "O come, all ye faithful, joyful and triumphant,\nO come ye, O come ye to Bethlehem!\nCome and behold Him, born the King of angels:" },
+            { label: 'Refrain', isRefrain: true, text: "O come, let us adore Him,\nO come, let us adore Him,\nO come, let us adore Him,\nChrist the Lord!" },
+            { label: 'Verse 2', text: "Sing, choirs of angels, sing in exultation,\nSing, all ye citizens of heaven above!\nGlory to God, all glory in the highest:" },
+            { label: 'Verse 3', text: "Yea, Lord, we greet Thee, born this happy morning,\nJesus, to Thee be all glory given;\nWord of the Father, now in flesh appearing:" }
+          ]
+        },
+        joyToTheWorld: {
+          title: 'Joy to the World',
+          ytId: '7bqkW6bLZMg',
+          artist: 'Reawaken Hymns',
+          note: '救主聖誕日回應詩 · 普世歡騰頌讚主降生',
+          stanzas: [
+            { label: 'Verse 1', text: "Joy to the world, the Lord is come!\nLet earth receive her King;\nLet every heart prepare Him room,\nAnd heaven and nature sing,\nAnd heaven and nature sing,\nAnd heaven, and heaven, and nature sing." },
+            { label: 'Verse 2', text: "Joy to the earth, the Savior reigns!\nLet men their songs employ;\nWhile fields and floods, rocks, hills, and plains\nRepeat the sounding joy,\nRepeat the sounding joy,\nRepeat, repeat, the sounding joy." },
+            { label: 'Verse 3', text: "He rules the world with truth and grace,\nAnd makes the nations prove\nThe glories of His righteousness,\nAnd wonders of His love,\nAnd wonders of His love,\nAnd wonders, wonders, of His love." }
+          ]
+        }
+      };
+
+      // =========================================================================
+      // 3. WEEKLY LITURGY DATA (HK SKH Verified Collects & Candle Prayers)
+      // =========================================================================
+      const WEEKS = {
+        1: {
+          label: '將臨期第一週',
+          theme: '醒寤 · 從黑暗到光明',
+          season: 'purple',
+          candles: 1,
+          candleSubtitle: '（第一支紫色：舊約列祖之燭 · 醒寤）',
+          candleCaption: '本週燃點：1 支紫色聖燭（醒寤）',
+          candlePrayer: `至高榮耀的<span data-term="god">上帝</span>，我們先祖的主，祢是當受頌揚的，願讚美歸於祢！昔日祢呼召以色列人的先祖藉信靠和盼望，在主亮光中走那應許之路。如今願我們都能順服祢的呼召，以預備及警醒的心迎接基督──祂是我們腳前的燈和路上的光，是我們的拯救。`,
+          collectTitle: '3. 將臨期第一週祝文',
+          collect: `全能的<span data-term="god">上帝</span>，昔日聖子耶穌基督極自甘卑微而降世，住在我們中間；求祢賜恩典，使我們在世之時，能脫去暗昧的行為，穿上光明的盔甲，如此，到了末日，即聖子大有榮耀威嚴再臨，審判活人死人的時候，我們就可以靠聖子而復活，享永生；聖子和聖父、<span data-term="spirit">聖靈</span>，惟一<span data-term="god">上帝</span>，一同永生，一同掌權，永世無盡。`
+        },
+        2: {
+          label: '將臨期第二週',
+          theme: '悔改 · 預備主的道路',
+          season: 'purple',
+          candles: 2,
+          candleSubtitle: '（第二支紫色：先知之燭 · 悔改）',
+          candleCaption: '本週燃點：2 支紫色聖燭（醒寤、悔改）',
+          candlePrayer: `至高榮耀的<span data-term="god">上帝</span>，眾先知的主，祢是當受頌揚的，願讚美歸於祢！昔日祢差遣先知宣告祢的公義與救恩，勸勉百姓回轉歸向祢。如今求祢開啟我們的耳朵與心靈，使我們聽從聖言的提醒，修直主的道路，迎接和平之君的降臨。`,
+          collectTitle: '3. 將臨期第二週祝文',
+          collect: `慈悲的<span data-term="god">上帝</span>，祢曾差遣祢的使者——先知——勸人悔改，預備我們得救的道路；求祢賜恩典，叫我們留意他們的警告，棄絕我們的罪惡，如此，我們就可以滿懷喜樂，歡迎我們的救主耶穌基督的降臨；聖子和聖父、<span data-term="spirit">聖靈</span>，惟一<span data-term="god">上帝</span>，一同永生，一同掌權，永世無盡。`
+        },
+        3: {
+          label: '將臨期第三週（喜樂週）',
+          theme: '喜樂 · 主已經近了',
+          season: 'rose',
+          candles: 3,
+          candleSubtitle: '（第三支粉紅色：施洗約翰之燭 · 喜樂）',
+          candleCaption: '本週燃點：2 支紫色 + 1 支粉紅色聖燭（喜樂）',
+          candlePrayer: `至高榮耀的<span data-term="god">上帝</span>，喜樂的源頭，祢是當受頌揚的，願讚美歸於祢！昔日祢差遣施洗約翰為真光作見證，宣告救主已經臨近。今日我們燃點喜樂之燭，求祢使我們在等候中常存盼望，以歡欣的心為基督作見證。`,
+          collectTitle: '3. 將臨期第三週祝文',
+          collect: `主啊，求祢顯出力量，施展大能，降臨在我們中間：我們被自己的罪阻擋，求祢施恩，憐恤我們，快來幫助我們，拯救我們，藉賴我們的主耶穌基督而求；惟願尊貴榮耀，歸與聖父、聖子、<span data-term="spirit">聖靈</span>，永世無盡。`
+        },
+        4: {
+          label: '將臨期第四週',
+          theme: '以馬內利 · 謙卑順服',
+          season: 'purple',
+          candles: 4,
+          candleSubtitle: '（第四支紫色：聖母馬利亞之燭 · 以馬內利）',
+          candleCaption: '本週燃點：3 支紫色 + 1 支粉紅色聖燭（以馬內利）',
+          candlePrayer: `至高榮耀的<span data-term="god">上帝</span>，滿有恩慈的主，祢是當受頌揚的，願讚美歸於祢！昔日祢揀選謙卑的馬利亞，成為道成肉身的器皿。求祢潔淨我們的心靈，使我們像她一樣順服祢的旨意，成為基督同在的居所。`,
+          collectTitle: '3. 將臨期第四週祝文',
+          collect: `全能的<span data-term="god">上帝</span>，求祢每天都察驗我們，潔淨我們的心，如此，當祢的聖子耶穌基督降臨的時候，就可以在我們裏面找到為祂所預備的居所；聖子和聖父、<span data-term="spirit">聖靈</span>，三位一體的主，惟一<span data-term="god">上帝</span>，一同永生，一同掌權，永世無盡。`
+        },
+        eve: {
+          label: '聖誕前夕（平安夜）',
+          theme: '真光照耀 · 基督降生',
+          season: 'gold',
+          candles: 5,
+          candleSubtitle: '（中央白色：基督真光之燭 · 道成肉身）',
+          candleCaption: '今日燃點：4 支外環聖燭 + 中央白色基督聖燭',
+          candlePrayer: `至高榮耀的<span data-term="god">上帝</span>，萬光之父，祢是當受頌揚的，願讚美歸於祢！在聖善的平安夜，我們點燃中央白色的基督之燭，紀念那照亮世界、驅散黑暗的真光已經降臨人間。願我們滿心歡喜迎接救主降生。`,
+          collectTitle: '3. 聖誕前夕祝文',
+          collect: `全能的<span data-term="god">上帝</span>，求祢每天都察驗我們，潔淨我們的心，如此，當祢的聖子耶穌基督降臨的時候，就可以在我們裏面找到為祂所預備的居所；聖子和聖父、<span data-term="spirit">聖靈</span>，三位一體的主，惟一<span data-term="god">上帝</span>，一同永生，一同掌權，永世無盡。`
+        },
+        xmas: {
+          label: '救主聖誕日',
+          theme: '道成肉身 · 普世歡騰',
+          season: 'gold',
+          candles: 5,
+          candleSubtitle: '（中央白色：基督真光之燭 · 救主降生）',
+          candleCaption: '今日燃點：全部 5 支聖燭（基督真光普照）',
+          candlePrayer: `至高榮耀的<span data-term="god">上帝</span>，今天我們高聲頌揚祢！祢將獨生愛子耶穌基督賜給世界，道成肉身住在我們中間，充充滿滿地有恩典有真理。願基督的真光永遠照亮我們的生命與這個世界。`,
+          collectTitle: '3. 救主聖誕日祝文',
+          collect: `全能的<span data-term="god">上帝</span>，祢曾將獨生聖子賜給我們，承擔了我們的人性，為聖潔的童貞女所生：我們既得重生，又蒙祢施恩收為義子，求祢使我們受<span data-term="spirit">聖靈</span>感動，日日更新，藉賴主耶穌基督而求；聖子和聖父、<span data-term="spirit">聖靈</span>，同享尊榮，永世無盡。`
+        }
+      };
+
+      // =========================================================================
+      // 4. COMPLETE 27-DAY PCUSA DAILY READINGS (Nov 29 – Dec 25, 2026)
+      // =========================================================================
+      const DAYS = [
+        // --- WEEK 1 (Nov 29 - Dec 5) ---
+        {
+          id: '2026-11-29', m: 11, d: 29, wd: '主日', week: 1, title: '將臨期第一主日 · 醒寤迎主',
+          hymn1: 'emmanuel', hymn2: 'longExpected',
+          bcw: { psalm: 'Ps 24', psalm2: 'Ps 150', ot: 'Isa 1:1-9', nt: '2 Pet 3:1-10', gospel: 'Matt 25:1-13', eve: 'Ps 25; 110' },
+          rcl: { psalm: 'Ps 80:1-7, 17-19', ot: 'Isa 64:1-9', nt: '1 Cor 1:3-9', gospel: 'Mark 13:24-37' },
+          q: ['在日常學業、社交或手機資訊的洪流中，甚麼事情最容易使我的心靈陷入「沉睡」？', '十個童女的比喻提醒我要預備油；今天我可以如何具體預備自己的心迎接主？']
+        },
+        {
+          id: '2026-11-30', m: 11, d: 30, wd: '一', week: 1, title: '將臨期第一週星期一',
+          hymn1: 'emmanuel', hymn2: 'longExpected',
+          bcw: { psalm: 'Ps 122', psalm2: 'Ps 145', ot: 'Isa 1:10-20', nt: '1 Thess 1:1-10', gospel: 'Luke 20:1-8', eve: 'Ps 40; 67' },
+          rcl: { psalm: 'Ps 79', ot: 'Mic 4:1-5', nt: 'Rev 15:1-8', gospel: null },
+          q: ['以賽亞書提醒我們「學習行善，尋求公平」；今天我在校園或家中可以做哪一件公義善良的事？', '我的敬拜是否只停留在口頭，還是真實影響了我的日常行為？']
+        },
+        {
+          id: '2026-12-01', m: 12, d: 1, wd: '二', week: 1, title: '將臨期第一週星期二',
+          hymn1: 'emmanuel', hymn2: 'longExpected',
+          bcw: { psalm: 'Ps 33', psalm2: 'Ps 146', ot: 'Isa 1:21-31', nt: '1 Thess 2:1-12', gospel: 'Luke 20:9-18', eve: 'Ps 85; 94' },
+          rcl: { psalm: 'Ps 79', ot: 'Mic 4:6-13', nt: 'Rev 18:1-10', gospel: null },
+          q: ['保羅說他以溫柔待人，如同母親乳養自己的孩子；今天我可以對哪一位朋友或家人展現溫柔？', '面對生命中的考驗或管教，我是否願意讓上帝煉淨我的內心？']
+        },
+        {
+          id: '2026-12-02', m: 12, d: 2, wd: '三', week: 1, title: '將臨期第一週星期三',
+          hymn1: 'emmanuel', hymn2: 'longExpected',
+          bcw: { psalm: 'Ps 50', psalm2: 'Ps 147:1-11', ot: 'Isa 2:1-4', nt: '1 Thess 2:13-20', gospel: 'Luke 20:19-26', eve: 'Ps 53; 17' },
+          rcl: { psalm: 'Ps 79', ot: 'Mic 5:1-5a', nt: null, gospel: 'Luke 21:34-38' },
+          q: ['以賽亞描繪「將刀打成犁頭」的和平異象；在人際衝突中，我如何成為締造和平的人？', '耶穌說「上帝的物當歸給上帝」；我生命中有甚麼部分還沒有真正交託給主？']
+        },
+        {
+          id: '2026-12-03', m: 12, d: 3, wd: '四', week: 1, title: '將臨期第一週星期四',
+          hymn1: 'emmanuel', hymn2: 'longExpected',
+          bcw: { psalm: 'Ps 18:1-20', psalm2: 'Ps 147:12-20', ot: 'Isa 2:5-22', nt: '1 Thess 3:1-13', gospel: 'Luke 20:27-40', eve: 'Ps 126; 62' },
+          rcl: { psalm: 'Ps 85:1-2, 8-13', ot: 'Hos 6:1-6', nt: '1 Thess 1:2-10', gospel: null },
+          q: ['「雅各家啊，來吧！我們在耶和華的光明中行走。」今天我要如何選擇行在光明中？', '保羅為教會祈求愛心增長；今天我可以為哪一位弟兄姊妹或同學獻上祝福禱告？']
+        },
+        {
+          id: '2026-12-04', m: 12, d: 4, wd: '五', week: 1, title: '將臨期第一週星期五',
+          hymn1: 'emmanuel', hymn2: 'longExpected',
+          bcw: { psalm: 'Ps 102', psalm2: 'Ps 148', ot: 'Isa 3:1-4:1', nt: '1 Thess 4:1-12', gospel: 'Luke 20:41-21:4', eve: 'Ps 130; 16' },
+          rcl: { psalm: 'Ps 85:1-2, 8-13', ot: 'Jer 1:4-10', nt: 'Acts 11:19-26', gospel: null },
+          q: ['窮寡婦投進兩個小錢，耶穌卻稱讚她獻上了全部；我如何以真誠的心奉獻自己的時間與才幹？', '保羅勉勵我們「立志作安靜人，辦自己的事」；今天我如何減少浮躁、專注做好本分？']
+        },
+        {
+          id: '2026-12-05', m: 12, d: 5, wd: '六', week: 1, title: '將臨期第一週星期六',
+          hymn1: 'emmanuel', hymn2: 'longExpected',
+          bcw: { psalm: 'Ps 90', psalm2: 'Ps 149', ot: 'Isa 4:2-6', nt: '1 Thess 4:13-18', gospel: 'Luke 21:5-19', eve: 'Ps 80; 72' },
+          rcl: { psalm: 'Ps 85:1-2, 8-13', ot: 'Ezek 36:24-28', nt: null, gospel: 'Mark 11:27-33' },
+          q: ['耶穌說：「你們常存忍耐，就必保全靈魂。」最近有哪件事需要我靠著主存心忍耐？', '回顧將臨期第一週，我在哪方面最感受到主的提醒與同在？']
+        },
+
+        // --- WEEK 2 (Dec 6 - Dec 12) ---
+        {
+          id: '2026-12-06', m: 12, d: 6, wd: '主日', week: 2, title: '將臨期第二主日 · 修直主道',
+          hymn1: 'loHowARose', hymn2: 'midnightClear',
+          bcw: { psalm: 'Ps 24', psalm2: 'Ps 150', ot: 'Isa 5:1-7', nt: '2 Pet 3:11-18', gospel: 'Luke 7:28-35', eve: 'Ps 25; 110' },
+          rcl: { psalm: 'Ps 85:1-2, 8-13', ot: 'Isa 40:1-11', nt: '2 Pet 3:8-15a', gospel: 'Mark 1:1-8' },
+          q: ['彼得勉勵我們「在我們主救主耶穌基督的恩典和知識上有長進」；這週我想在靈命上有哪些具體成長？', '今天我內心有哪些彎曲或驕傲的地方，需要求主修直與更新？']
+        },
+        {
+          id: '2026-12-07', m: 12, d: 7, wd: '一', week: 2, title: '將臨期第二週星期一',
+          hymn1: 'loHowARose', hymn2: 'midnightClear',
+          bcw: { psalm: 'Ps 122', psalm2: 'Ps 145', ot: 'Isa 5:8-17', nt: '1 Thess 5:1-11', gospel: 'Luke 21:20-28', eve: 'Ps 40; 67' },
+          rcl: { psalm: 'Ps 27', ot: 'Isa 26:7-15', nt: 'Acts 2:37-42', gospel: null },
+          q: ['「你們都是光明之子，都是白晝之子。」今天我如何以行動彼此勸慰、互相建立？', '面對不安或壓力時，我能否挺身昂首，仰望那位拯救我的主？']
+        },
+        {
+          id: '2026-12-08', m: 12, d: 8, wd: '二', week: 2, title: '將臨期第二週星期二',
+          hymn1: 'royalDavidsCity', hymn2: 'midnightClear',
+          bcw: { psalm: 'Ps 33', psalm2: 'Ps 146', ot: 'Isa 5:18-25', nt: '1 Thess 5:12-28', gospel: 'Luke 21:29-38', eve: 'Ps 85; 94' },
+          rcl: { psalm: 'Ps 27', ot: 'Isa 4:2-6', nt: 'Acts 11:1-18', gospel: null },
+          q: ['「要常常喜樂，不住地禱告，凡事謝恩。」今天有哪三件小事值得我向主感恩？', '耶穌提醒我們「時時警醒，常常祈求」；今天我會在甚麼時候分別五分鐘安靜禱告？']
+        },
+        {
+          id: '2026-12-09', m: 12, d: 9, wd: '三', week: 2, title: '將臨期第二週星期三',
+          hymn1: 'loHowARose', hymn2: 'midnightClear',
+          bcw: { psalm: 'Ps 50', psalm2: 'Ps 147:1-11', ot: 'Isa 6:1-13', nt: '2 Thess 1:1-12', gospel: 'John 7:53-8:11', eve: 'Ps 53; 17' },
+          rcl: { psalm: 'Ps 27', ot: 'Mal 2:10-3:1', nt: null, gospel: 'Luke 1:5-17' },
+          q: ['以賽亞回應主的呼召說：「我在這裡，請差遣我！」我是否願意回應主在身邊給予我的服事機會？', '耶穌滿有恩典地饒恕行淫的婦人，同時勉勵她「不要再犯罪」；我如何對人既滿有恩典又持守真理？']
+        },
+        {
+          id: '2026-12-10', m: 12, d: 10, wd: '四', week: 2, title: '將臨期第二週星期四',
+          hymn1: 'royalDavidsCity', hymn2: 'midnightClear',
+          bcw: { psalm: 'Ps 18:1-20', psalm2: 'Ps 147:12-20', ot: 'Isa 7:1-9', nt: '2 Thess 2:1-12', gospel: 'Luke 22:1-13', eve: 'Ps 126; 62' },
+          rcl: { psalm: 'Ps 126', ot: 'Hab 2:1-5', nt: 'Phil 3:7-11', gospel: null },
+          q: ['以賽亞書說：「你們若是不信，定然不得立穩。」目前有哪件事考驗著我對上帝的信靠？', '門徒為耶穌預備逾越節筵席；我今天如何以順服的小行動來預備主的同在？']
+        },
+        {
+          id: '2026-12-11', m: 12, d: 11, wd: '五', week: 2, title: '將臨期第二週星期五',
+          hymn1: 'loHowARose', hymn2: 'midnightClear',
+          bcw: { psalm: 'Ps 102', psalm2: 'Ps 148', ot: 'Isa 7:10-25', nt: '2 Thess 2:13-3:5', gospel: 'Luke 22:14-30', eve: 'Ps 130; 16' },
+          rcl: { psalm: 'Ps 126', ot: 'Hab 3:2-6', nt: 'Phil 3:12-16', gospel: null },
+          q: ['以賽亞預言童女懷孕生子，名為「以馬內利」（上帝與我們同在）；這應許如何安慰我今天的憂慮？', '耶穌說：「我在你們中間如同服事人的。」今天我可以如何謙卑服事身邊的人？']
+        },
+        {
+          id: '2026-12-12', m: 12, d: 12, wd: '六', week: 2, title: '將臨期第二週星期六',
+          hymn1: 'royalDavidsCity', hymn2: 'midnightClear',
+          bcw: { psalm: 'Ps 90', psalm2: 'Ps 149', ot: 'Isa 8:1-15', nt: '2 Thess 3:6-18', gospel: 'Luke 22:31-38', eve: 'Ps 80; 72' },
+          rcl: { psalm: 'Ps 126', ot: 'Hab 3:13-19', nt: null, gospel: 'Matt 21:28-32' },
+          q: ['耶穌對彼得說：「我已經為你祈求，叫你不至於失了信心。」知道主也為我代求，給我帶來甚麼力量？', '保羅勸勉我們「行善不可喪志」；這週有哪一件善事是我應該堅持做下去的？']
+        },
+
+        // --- WEEK 3 (Dec 13 - Dec 19: Gaudete / Joy) ---
+        {
+          id: '2026-12-13', m: 12, d: 13, wd: '主日', week: 3, title: '將臨期第三主日（喜樂主日）',
+          hymn1: 'godRestYouMerry', hymn2: 'angelsWeHaveHeard',
+          bcw: { psalm: 'Ps 24', psalm2: 'Ps 150', ot: 'Isa 13:1-13', nt: 'Heb 12:18-29', gospel: 'John 3:22-30', eve: 'Ps 25; 110' },
+          rcl: { psalm: 'Ps 126', ot: 'Isa 61:1-4, 8-11', nt: '1 Thess 5:16-24', gospel: 'John 1:6-8, 19-28' },
+          q: ['施洗約翰喜樂地宣告：「祂必興旺，我必衰微。」當我不再以自我為中心時，會帶來怎樣的自由與喜樂？', '我們既得了不能震動的國，今天我如何以感恩與虔誠敬畏的心事奉主？']
+        },
+        {
+          id: '2026-12-14', m: 12, d: 14, wd: '一', week: 3, title: '將臨期第三週星期一',
+          hymn1: 'godRestYouMerry', hymn2: 'angelsWeHaveHeard',
+          bcw: { psalm: 'Ps 122', psalm2: 'Ps 145', ot: 'Isa 8:16-9:1', nt: '2 Pet 1:1-11', gospel: 'Luke 22:39-53', eve: 'Ps 40; 67' },
+          rcl: { psalm: 'Ps 125', ot: '1 Kgs 18:1-18', nt: 'Eph 6:10-17', gospel: null },
+          q: ['彼得列出信心、德行、節制、忍耐、愛心等品格；今天我想刻意操練哪一項品格？', '耶穌在客西馬尼園禱告「不要成就我的意思，只要成就你的意思」；今天我有甚麼計劃需要交託給主？']
+        },
+        {
+          id: '2026-12-15', m: 12, d: 15, wd: '二', week: 3, title: '將臨期第三週星期二',
+          hymn1: 'godRestYouMerry', hymn2: 'harkTheHerald',
+          bcw: { psalm: 'Ps 33', psalm2: 'Ps 146', ot: 'Isa 9:2-7', nt: '2 Pet 1:12-21', gospel: 'Luke 22:54-69', eve: 'Ps 85; 94' },
+          rcl: { psalm: 'Ps 125', ot: '2 Kgs 2:9-22', nt: 'Acts 3:17-4:4', gospel: null },
+          q: ['「在黑暗中行走的百姓看見了大光！」以賽亞稱這嬰孩為奇妙策士、和平的君；哪一個稱號今天最觸動我？', '彼得曾三次不認主，但主的慈愛挽回了他；我如何誠實面對自己的軟弱並再次歸向主？']
+        },
+        {
+          id: '2026-12-16', m: 12, d: 16, wd: '三', week: 3, title: '將臨期第三週星期三',
+          hymn1: 'godRestYouMerry', hymn2: 'angelsWeHaveHeard',
+          bcw: { psalm: 'Ps 50', psalm2: 'Ps 147:1-11', ot: 'Isa 9:8-17', nt: '2 Pet 2:1-10', gospel: 'Mark 1:1-8', eve: 'Ps 53; 17' },
+          rcl: { psalm: 'Ps 125', ot: 'Mal 3:16-4:6', nt: null, gospel: 'Mark 9:9-13' },
+          q: ['施洗約翰在曠野呼喊預備主的道；在喧囂忙碌的生活中，我如何為自己留出一片「曠野」聆聽主的聲音？', '約翰謙卑地指明那位比他能力更大的主；今天我如何讓別人透過我認識基督？']
+        },
+        {
+          id: '2026-12-17', m: 12, d: 17, wd: '四', week: 3, title: '將臨期第三週星期四',
+          hymn1: 'godRestYouMerry', hymn2: 'harkTheHerald',
+          bcw: { psalm: 'Ps 18:1-20', psalm2: 'Ps 147:12-20', ot: 'Isa 9:18-10:4', nt: '2 Pet 2:10-16', gospel: 'Matt 3:1-12', eve: 'Ps 126; 62' },
+          rcl: { psalm: 'Ps 89:1-4, 19-26', ot: '2 Sam 6:1-11', nt: 'Heb 1:1-4', gospel: null },
+          q: ['「你們要結出果子來，與悔改的心相稱。」我最近有哪些生命改變，證明我真心跟隨主？', '面對社會或校園中的不公義，我如何保持清醒的良心與憐憫的心？']
+        },
+        {
+          id: '2026-12-18', m: 12, d: 18, wd: '五', week: 3, title: '將臨期第三週星期五',
+          hymn1: 'godRestYouMerry', hymn2: 'angelsWeHaveHeard',
+          bcw: { psalm: 'Ps 102', psalm2: 'Ps 148', ot: 'Isa 11:1-9', nt: 'Eph 6:10-20', gospel: 'John 3:16-21', eve: 'Ps 130; 16' },
+          rcl: { psalm: 'Ps 89:1-4, 19-26', ot: '2 Sam 6:12-19', nt: 'Heb 1:5-14', gospel: null },
+          q: ['「神愛世人，甚至將他的獨生子賜給他們。」這份無條件的愛如何改變我對自己和他人的看法？', '保羅提醒我們穿戴上帝所賜的全副軍裝；今天我最需要哪一件屬靈軍裝（真理、公義、平安、信德）？']
+        },
+        {
+          id: '2026-12-19', m: 12, d: 19, wd: '六', week: 3, title: '將臨期第三週星期六',
+          hymn1: 'godRestYouMerry', hymn2: 'harkTheHerald',
+          bcw: { psalm: 'Ps 90', psalm2: 'Ps 149', ot: 'Isa 11:10-16', nt: 'Rev 20:1-10', gospel: 'John 5:30-47', eve: 'Ps 80; 72' },
+          rcl: { psalm: 'Ps 89:1-4, 19-26', ot: 'Judg 13:2-24', nt: null, gospel: 'John 7:40-52' },
+          q: ['耶穌說：「我不求自己的意思，只求那差我來者的意思。」我今天的決定是以自己還是以主為中心？', '我是否常常看重人的稱讚，過於尋求從獨一上帝而來的榮耀？']
+        },
+
+        // --- WEEK 4 (Dec 20 - Dec 23: Love / Emmanuel) ---
+        {
+          id: '2026-12-20', m: 12, d: 20, wd: '主日', week: 4, title: '將臨期第四主日 · 以馬內利',
+          hymn1: 'littleTown', hymn2: 'whatChildIsThis',
+          bcw: { psalm: 'Ps 24', psalm2: 'Ps 150', ot: 'Isa 28:9-22', nt: 'Rev 20:11-21:8', gospel: 'Luke 1:5-25', eve: 'Ps 25; 110' },
+          rcl: { psalm: 'Luke 1:46-55', ot: '2 Sam 7:1-11, 16', nt: 'Rom 16:25-27', gospel: 'Luke 1:26-38' },
+          q: ['啟示錄應許上帝要「擦去他們一切的眼淚」，將一切都更新；這盼望如何帶給我今天前行的勇氣？', '撒迦利亞因懷疑而暫時失聲，卻在靜默中經歷神蹟；我是否願意在安靜中重新學習信靠？']
+        },
+        {
+          id: '2026-12-21', m: 12, d: 21, wd: '一', week: 4, title: '將臨期第四週星期一',
+          hymn1: 'littleTown', hymn2: 'whatChildIsThis',
+          bcw: { psalm: 'Ps 122', psalm2: 'Ps 145', ot: 'Isa 29:9-24', nt: 'Rev 21:9-21', gospel: 'Luke 1:26-38', eve: 'Ps 40; 67' },
+          rcl: { psalm: 'Luke 1:46-55', ot: '1 Sam 1:1-18', nt: 'Heb 9:1-14', gospel: null },
+          q: ['馬利亞回應天使說：「我是主的使女，情願照你的話成就在我身上。」我願意對主說「我願意」的事是甚麼？', '「因為出於上帝的話，沒有一句不帶能力的。」今天我要抓緊主哪一句應許？']
+        },
+        {
+          id: '2026-12-22', m: 12, d: 22, wd: '二', week: 4, title: '將臨期第四週星期二',
+          hymn1: 'firstNoel', hymn2: 'whatChildIsThis',
+          bcw: { psalm: 'Ps 33', psalm2: 'Ps 146', ot: 'Isa 31:1-9', nt: 'Rev 21:22-22:5', gospel: 'Luke 1:39-56', eve: 'Ps 85; 94' },
+          rcl: { psalm: 'Luke 1:46-55', ot: '1 Sam 1:19-28', nt: 'Heb 8:1-13', gospel: null },
+          q: ['馬利亞頌讚「我心尊主為大，我靈以上帝我的救主為樂」；今天我想為上帝在我生命中的哪件大事讚美祂？', '伊利莎白與馬利亞彼此激勵；今天我可以傳訊息或打電話鼓勵哪一位朋友？']
+        },
+        {
+          id: '2026-12-23', m: 12, d: 23, wd: '三', week: 4, title: '將臨期第四週星期三',
+          hymn1: 'firstNoel', hymn2: 'whatChildIsThis',
+          bcw: { psalm: 'Ps 50', psalm2: 'Ps 147:1-11', ot: 'Isa 33:17-22', nt: 'Rev 22:6-11, 18-20', gospel: 'Luke 1:57-66', eve: 'Ps 53; 17' },
+          rcl: { psalm: 'Luke 1:46-55', ot: '1 Sam 2:1-10', nt: null, gospel: 'Mark 11:1-11' },
+          q: ['啟示錄結尾熱切呼求：「主耶穌啊，我願你來！」聖誕前夕，我最渴望主耶穌進入我生命的哪個角落？', '約翰出生時，鄰里都看見主向他大施憐憫；我最近在哪件事上經歷了主的恩典？']
+        },
+
+        // --- CHRISTMAS EVE & CHRISTMAS DAY ---
+        {
+          id: '2026-12-24', m: 12, d: 24, wd: '四', week: 'eve', title: '聖誕前夕（平安夜）· 清晨日光',
+          hymn1: 'silentNight', hymn2: 'oHolyNight',
+          bcw: { psalm: 'Ps 18:1-20', psalm2: 'Ps 147:12-20', ot: 'Isa 35:1-10', nt: 'Rev 22:12-17, 21', gospel: 'Luke 1:67-80', eve: 'Ps 132; 114' },
+          rcl: { psalm: 'Ps 96', ot: 'Isa 9:2-7', nt: 'Titus 2:11-14', gospel: 'Luke 2:1-20' },
+          q: ['撒迦利亞頌讚「清晨的日光從高天臨到我們，把我們的腳引到平安的路上」；今晚我最想把誰交託在這份平安裡？', '在熱鬧的平安夜，我如何保留一片靜謐的空間，單單迎接馬槽裡的救主？']
+        },
+        {
+          id: '2026-12-25', m: 12, d: 25, wd: '五', week: 'xmas', title: '救主聖誕日 · 道成肉身',
+          hymn1: 'oComeAllYeFaithful', hymn2: 'joyToTheWorld',
+          bcw: { psalm: 'Ps 2', psalm2: 'Ps 148', ot: 'Zech 2:10-13', nt: '1 John 4:7-16', gospel: 'John 3:31-36', eve: 'Ps 98; 96' },
+          rcl: { psalm: 'Ps 98', ot: 'Isa 52:7-10', nt: 'Heb 1:1-4', gospel: 'John 1:1-14' },
+          q: ['「上帝就是愛。」上帝差遣獨生子到世間來，使我們藉著祂得生；今天我如何把這份愛分享給身邊的人？', '完成這 27 天的將臨期晨禱，我最想向道成肉身的基督獻上怎樣的感恩禱告？']
+        }
+      ];
+
+      // =========================================================================
+      // 5. APPLICATION STATE
+      // =========================================================================
+      let currentDayIndex = 0;
+      let localTodayIndex = -1; // Index in DAYS if device date is Nov 29 - Dec 25
+      let currentTrack = 'bcw'; // 'bcw' or 'rcl'
+      let isCatholic = false;
+      let fontScale = 1;
+      let isWreathLit = true; // Auto-lit for crisp devotional feel, tap to toggle
+      let timerSeconds = 120;
+      let timerInterval = null;
+      const chapterCache = {}; // In-memory + localStorage cache
+
+      // =========================================================================
+      // 6. REFERENCE PARSER & BOLLS BIBLE API (CUNP / 新標點和合本)
+      // =========================================================================
+      function formatChineseRef(refStr) {
+        if (!refStr) return '';
+        const match = refStr.match(/^([1-3]?\s?[A-Za-z]+)\s+(.+)$/);
+        if (!match) return refStr;
+        const bookKey = match[1].trim();
+        const rest = match[2].trim();
+        const book = BOOKS[bookKey];
+        return book ? `${book.zh} ${rest}` : refStr;
+      }
+
+      function bibleGatewayUrl(refStr) {
+        return `https://www.biblegateway.com/passage/?search=${encodeURIComponent(refStr)}&version=CUVMPT`;
+      }
+
+      // Parse reference string into array of { bookId, chapter, startVerse, endVerse }
+      // Handles: "Ps 24", "Isa 1:1-9", "Ps 80:1-7, 17-19", "Isa 3:1-4:1", "Mic 5:1-5a"
+      function parseReference(refStr) {
+        const match = refStr.match(/^([1-3]?\s?[A-Za-z]+)\s+(.+)$/);
+        if (!match) return [];
+        const bookKey = match[1].trim();
+        const book = BOOKS[bookKey];
+        if (!book) return [];
+
+        const spec = match[2].trim();
+        const segments = [];
+
+        // Case 1: Whole chapter (e.g. "Ps 24")
+        if (/^\d+$/.test(spec)) {
+          segments.push({ bookId: book.id, chapter: parseInt(spec, 10), startVerse: 1, endVerse: 999 });
+          return segments;
+        }
+
+        // Case 2: Cross-chapter range (e.g. "3:1-4:1" or "20:41-21:4")
+        const crossMatch = spec.match(/^(\d+):(\d+)[a-z]?\s*[-–]\s*(\d+):(\d+)[a-z]?$/);
+        if (crossMatch) {
+          const c1 = parseInt(crossMatch[1], 10);
+          const v1 = parseInt(crossMatch[2], 10);
+          const c2 = parseInt(crossMatch[3], 10);
+          const v2 = parseInt(crossMatch[4], 10);
+          for (let c = c1; c <= c2; c++) {
+            segments.push({
+              bookId: book.id,
+              chapter: c,
+              startVerse: c === c1 ? v1 : 1,
+              endVerse: c === c2 ? v2 : 999
+            });
+          }
+          return segments;
+        }
+
+        // Case 3: Single chapter with comma-separated ranges (e.g. "80:1-7, 17-19" or "22:6-11, 18-20")
+        const colonIdx = spec.indexOf(':');
+        if (colonIdx !== -1) {
+          const ch = parseInt(spec.slice(0, colonIdx), 10);
+          const verseParts = spec.slice(colonIdx + 1).split(',');
+          verseParts.forEach((part) => {
+            const cleaned = part.trim().replace(/[a-z]/gi, '');
+            if (cleaned.includes('-') || cleaned.includes('–')) {
+              const [s, e] = cleaned.split(/[-–]/).map((n) => parseInt(n.trim(), 10));
+              if (!isNaN(s) && !isNaN(e)) {
+                segments.push({ bookId: book.id, chapter: ch, startVerse: s, endVerse: e });
+              }
+            } else {
+              const v = parseInt(cleaned, 10);
+              if (!isNaN(v)) {
+                segments.push({ bookId: book.id, chapter: ch, startVerse: v, endVerse: v });
+              }
+            }
+          });
+        }
+        return segments;
+      }
+
+      // Clean HTML tags from Bolls API verse text while preserving pure CUV text
+      function cleanBollsText(raw) {
+        if (!raw) return '';
+        const div = document.createElement('div');
+        div.innerHTML = raw.replace(/<br\s*\/?>/gi, ' ');
+        // Remove any footnote <sup> elements if present
+        div.querySelectorAll('sup').forEach((el) => el.remove());
+        return (div.textContent || div.innerText || '').trim();
+      }
+
+      async function fetchChapterCUNP(bookId, chapter) {
+        const key = `cuv_cunp_${bookId}_${chapter}`;
+        if (chapterCache[key]) return chapterCache[key];
+
+        try {
+          const cached = localStorage.getItem(key);
+          if (cached) {
+            const parsed = JSON.parse(cached);
+            chapterCache[key] = parsed;
+            return parsed;
+          }
+        } catch (_) {}
+
+        const url = `https://bolls.life/get-text/CUNP/${bookId}/${chapter}/`;
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        const verses = data.map((v) => ({
+          verse: v.verse,
+          text: cleanBollsText(v.text)
+        }));
+
+        chapterCache[key] = verses;
+        try {
+          localStorage.setItem(key, JSON.stringify(verses));
+        } catch (_) {}
+        return verses;
+      }
+
+      async function fetchPassageVerses(refStr) {
+        const segments = parseReference(refStr);
+        const results = [];
+        for (const seg of segments) {
+          const chVerses = await fetchChapterCUNP(seg.bookId, seg.chapter);
+          const filtered = chVerses.filter((v) => v.verse >= seg.startVerse && v.verse <= seg.endVerse);
+          filtered.forEach((v) => {
+            results.push({ chapter: seg.chapter, verse: v.verse, text: v.text });
+          });
+        }
+        return results;
+      }
+
+      // =========================================================================
+      // 7. RENDERING HELPERS
+      // =========================================================================
+      function applyTerminology() {
+        const mode = isCatholic ? 'catholic' : 'skh';
+        const termMap = {
+          god: { skh: '上帝', catholic: '天主' },
+          spirit: { skh: '聖靈', catholic: '聖神' },
+          amen: { skh: '阿們', catholic: '亞孟' },
+          alleluia: { skh: '哈利路亞', catholic: '亞肋路亞' }
+        };
+        document.querySelectorAll('[data-term]').forEach((el) => {
+          const key = el.getAttribute('data-term');
+          if (termMap[key]) el.textContent = termMap[key][mode];
+        });
+      }
+
+      function renderHymnCard(containerId, hymnKey, badgeText, videoId) {
+        const hymn = HYMNS[hymnKey];
+        const container = document.getElementById(containerId);
+        if (!hymn || !container) return;
+
+        const stanzasHtml = hymn.stanzas.map((st) => {
+          const formattedText = st.text.replace(/\n/g, '<br />');
+          if (st.isRefrain) {
+            return `
+              <div class="pl-4 border-l-2 border-advent-gold dark:border-advent-warmGold bg-advent-goldSoft/60 dark:bg-advent-warmGold/10 py-2.5 pr-3 rounded-r-xl italic">
+                <p class="font-ui not-italic text-[11px] uppercase tracking-widest text-advent-gold dark:text-advent-warmGold font-semibold mb-1">${st.label}</p>
+                <p class="font-semibold text-charcoal dark:text-ivory">${formattedText}</p>
+              </div>`;
+          }
+          return `
+            <div>
+              <p class="font-ui text-[11px] uppercase tracking-widest season-text opacity-80 font-semibold mb-1">${st.label}</p>
+              <p>${formattedText}</p>
+            </div>`;
+        }).join('');
+
+        container.innerHTML = `
+          <div class="rounded-2xl bg-white dark:bg-obsidianCard border border-charcoal/10 dark:border-ivory/10 shadow-sm overflow-hidden">
+            <div class="p-4 sm:p-5 bg-gradient-to-r from-advent-purple/10 via-transparent to-advent-gold/10 dark:from-advent-violet/15 dark:to-advent-warmGold/10 border-b border-charcoal/10 dark:border-ivory/10">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <span class="inline-block text-[11px] font-ui font-semibold uppercase tracking-wider text-advent-gold dark:text-advent-warmGold mb-1">
+                    ${badgeText}
+                  </span>
+                  <h3 class="font-hymn text-2xl font-bold text-charcoal dark:text-ivory leading-snug">
+                    ${hymn.title}
+                  </h3>
+                  <p class="text-xs font-ui text-charcoal/60 dark:text-ivory/60 mt-0.5">${hymn.artist}</p>
+                </div>
+                <button
+                  type="button"
+                  data-toggle-video="${videoId}"
+                  class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-ui font-medium season-bg text-white dark:text-obsidian hover:opacity-90 active:scale-95 transition"
+                >
+                  收合影片
+                </button>
+              </div>
+              <p class="text-xs font-ui season-text mt-3 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-advent-gold dark:bg-advent-warmGold"></span>
+                ${hymn.note}
+              </p>
+            </div>
+
+            <div id="${videoId}" class="bg-black transition-all duration-300">
+              <div class="relative w-full aspect-video">
+                <iframe
+                  class="absolute inset-0 w-full h-full"
+                  src="https://www.youtube.com/embed/${hymn.ytId}?rel=0"
+                  title="${hymn.title} - ${hymn.artist}"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="px-4 py-2 bg-charcoal/95 flex justify-end">
+                <a
+                  href="https://www.youtube.com/watch?v=${hymn.ytId}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-xs font-ui text-ivory/80 hover:text-advent-warmGold flex items-center gap-1 transition"
+                >
+                  <span>在 YouTube 開啟</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-5 hymn-lyrics text-charcoal/90 dark:text-ivory/90">
+              ${stanzasHtml}
+            </div>
+          </div>
+        `;
+
+        // Attach toggle listener
+        const btn = container.querySelector(`[data-toggle-video="${videoId}"]`);
+        const vid = container.querySelector(`#${videoId}`);
+        if (btn && vid) {
+          btn.addEventListener('click', () => {
+            const hidden = vid.classList.toggle('hidden');
+            btn.textContent = hidden ? '展開影片' : '收合影片';
+          });
+        }
+      }
+
+      // Render 5-candle SVG wreath
+      function renderAdventWreath(litCount) {
+        const layer = document.getElementById('wreath-candles-layer');
+        const badge = document.getElementById('wreath-status-badge');
+        if (!layer) return;
+
+        // 5 candles: 1(W1 Purple), 2(W2 Purple), 5(Center White Christ), 3(W3 Rose), 4(W4 Purple)
+        const candleSpecs = [
+          { order: 1, x: 58, y: 78, h: 64, fill: 'url(#gradPurple)', top: '#73488E', label: '醒寤' },
+          { order: 2, x: 106, y: 72, h: 70, fill: 'url(#gradPurple)', top: '#73488E', label: '悔改' },
+          { order: 5, x: 160, y: 58, h: 86, fill: 'url(#gradWhite)', top: '#FFFFFF', label: '基督' },
+          { order: 3, x: 214, y: 72, h: 70, fill: 'url(#gradRose)', top: '#D46A94', label: '喜樂' },
+          { order: 4, x: 262, y: 78, h: 64, fill: 'url(#gradPurple)', top: '#73488E', label: '以馬內利' }
+        ];
+
+        layer.innerHTML = candleSpecs.map((c) => {
+          const active = isWreathLit && c.order <= litCount;
+          const flameY = c.y - 12;
+          return `
+            <g>
+              ${active ? `<circle cx="${c.x}" cy="${flameY - 8}" r="28" fill="url(#flameGlow)" class="candle-glow" />` : ''}
+              ${active ? `
+                <g class="candle-flame">
+                  <path d="M${c.x} ${flameY - 26} C${c.x + 7} ${flameY - 12}, ${c.x + 8} ${flameY}, ${c.x} ${flameY + 4} C${c.x - 8} ${flameY}, ${c.x - 7} ${flameY - 12}, ${c.x} ${flameY - 26} Z" fill="#F59E0B" />
+                  <path d="M${c.x} ${flameY - 19} C${c.x + 4} ${flameY - 9}, ${c.x + 4.5} ${flameY - 1}, ${c.x} ${flameY + 2} C${c.x - 4.5} ${flameY - 1}, ${c.x - 4} ${flameY - 9}, ${c.x} ${flameY - 19} Z" fill="#FEF08A" />
+                </g>
+              ` : ''}
+              <line x1="${c.x}" y1="${c.y - 8}" x2="${c.x}" y2="${c.y}" stroke="#2D2A2E" stroke-width="2" stroke-linecap="round" class="dark:stroke-ivory/70" />
+              <rect x="${c.x - 14}" y="${c.y}" width="28" height="${c.h}" rx="4" fill="${c.fill}" stroke="rgba(0,0,0,0.08)" stroke-width="1" />
+              <ellipse cx="${c.x}" cy="${c.y}" rx="14" ry="4" fill="${c.top}" />
+              <rect x="${c.x - 14}" y="${c.y + c.h - 14}" width="28" height="4" fill="#B69148" opacity="0.85" />
+            </g>
+          `;
+        }).join('');
+
+        badge.textContent = isWreathLit
+          ? `已燃點 ${litCount} 支聖燭（點擊可熄滅／重燃）`
+          : `點擊燃點本週 ${litCount} 支聖燭`;
+      }
+
+      // Render a Psalm card in Responsive 領/應 format
+      function createPsalmCardSkeleton(title, refStr, extraRefNote) {
+        const zhRef = formatChineseRef(refStr);
+        const bgUrl = bibleGatewayUrl(refStr);
+        const card = document.createElement('div');
+        card.className = 'space-y-3.5 liturgy-body';
+        card.innerHTML = `
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">${title}：${zhRef}</h3>
+            <a href="${bgUrl}" target="_blank" rel="noopener noreferrer" class="text-xs font-ui season-text hover:underline">BibleGateway ↗</a>
+          </div>
+          ${extraRefNote ? `<p class="text-xs font-ui text-charcoal/60 dark:text-ivory/60">${extraRefNote}</p>` : ''}
+          <div class="psalm-body space-y-3">
+            <div class="p-4 rounded-2xl bg-white dark:bg-obsidianCard border border-charcoal/10 dark:border-ivory/10 text-xs font-ui text-charcoal/60 dark:text-ivory/60 animate-pulse">
+              正在載入新標點和合本經文 (${zhRef})…
+            </div>
+          </div>
+        `;
+        return card;
+      }
+
+      function populatePsalmResponsive(card, verses, refStr) {
+        const body = card.querySelector('.psalm-body');
+        if (!verses || verses.length === 0) {
+          body.innerHTML = `<div class="p-4 rounded-2xl bg-white dark:bg-obsidianCard border border-charcoal/10 dark:border-ivory/10 text-sm">暫時無法載入經文，請點擊上方 <a href="${bibleGatewayUrl(refStr)}" target="_blank" rel="noopener noreferrer" class="season-text underline">BibleGateway 和合本</a> 閱讀。</div>`;
+          return;
+        }
+
+        const LIMIT = 8;
+        const hasMore = verses.length > LIMIT;
+
+        const renderLines = (list) => list.map((v, idx) => {
+          const isLeader = idx % 2 === 0;
+          if (isLeader) {
+            return `
+              <div class="space-y-1">
+                <span class="inline-block px-2 py-0.5 rounded-full text-[11px] font-ui font-medium bg-advent-gold/15 text-advent-gold dark:bg-advent-warmGold/20 dark:text-advent-warmGold">領</span>
+                <p class="scripture-text"><span class="v-num">${v.verse}</span>${v.text}</p>
+              </div>`;
+          }
+          return `
+            <div class="p-3.5 rounded-2xl border-l-4 border-advent-gold dark:border-advent-warmGold bg-advent-goldSoft/65 dark:bg-advent-warmGold/15 shadow-sm">
+              <span class="inline-block text-[11px] font-ui font-bold text-advent-gold dark:text-advent-warmGold mb-0.5">應（全體）</span>
+              <p class="scripture-text font-medium text-charcoal dark:text-ivory"><span class="v-num">${v.verse}</span>${v.text}</p>
+            </div>`;
+        }).join('');
+
+        let expanded = false;
+        const update = () => {
+          const slice = expanded ? verses : verses.slice(0, LIMIT);
+          body.innerHTML = renderLines(slice) + (hasMore ? `
+            <button type="button" class="btn-expand-psalm w-full py-2 rounded-xl text-xs font-ui font-medium border border-charcoal/15 dark:border-ivory/15 hover:bg-charcoal/5 dark:hover:bg-ivory/10 transition">
+              ${expanded ? '收合詩篇（保留前 8 節）' : `展開全篇詩篇（尚餘 ${verses.length - LIMIT} 節）`}
+            </button>
+          ` : '');
+          const btn = body.querySelector('.btn-expand-psalm');
+          if (btn) {
+            btn.addEventListener('click', () => {
+              expanded = !expanded;
+              update();
+            });
+          }
+        };
+        update();
+      }
+
+      // Render OT / NT / Gospel card
+      function createReadingCardSkeleton(roleTitle, refStr, isGospel) {
+        const zhRef = formatChineseRef(refStr);
+        const bgUrl = bibleGatewayUrl(refStr);
+        const card = document.createElement('div');
+        card.className = 'space-y-3.5 liturgy-body pt-2';
+
+        let acclamationHtml = '';
+        if (isGospel) {
+          acclamationHtml = `
+            <div class="space-y-2.5 pb-2">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-ui font-semibold text-advent-gold dark:text-advent-warmGold">福音前歡呼（詩篇 85:7 · 和合本）</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-ui bg-advent-gold/15 text-advent-gold dark:bg-advent-warmGold/20 dark:text-advent-warmGold">會眾站立</span>
+              </div>
+              <div class="p-3.5 rounded-2xl border-l-4 border-advent-gold dark:border-advent-warmGold bg-advent-goldSoft/65 dark:bg-advent-warmGold/15 text-sm">
+                <p><strong class="season-text">主禮：</strong><span data-term="alleluia">哈利路亞</span>。耶和華啊，求你使我們得見你的慈愛，又將你的救恩賜給我們。</p>
+                <p class="mt-1 font-medium"><strong class="text-advent-gold dark:text-advent-warmGold">全體：</strong><span data-term="alleluia">哈利路亞</span>！願榮耀歸於主基督。</p>
+              </div>
+            </div>`;
+        }
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-serifTC text-lg font-bold text-charcoal dark:text-ivory">${roleTitle}：${zhRef}</h3>
+            <a href="${bgUrl}" target="_blank" rel="noopener noreferrer" class="text-xs font-ui season-text hover:underline">BibleGateway ↗</a>
+          </div>
+          ${acclamationHtml}
+          <div class="reading-card-box p-5 rounded-2xl bg-white dark:bg-obsidianCard border ${isGospel ? 'border-advent-gold/35 dark:border-advent-warmGold/30' : 'border-charcoal/10 dark:border-ivory/10'} shadow-sm space-y-3">
+            <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">${isGospel ? '主禮' : '讀經員'}</span>
+            <div class="reading-verses scripture-text text-charcoal/90 dark:text-ivory/90">
+              <span class="text-xs font-ui text-charcoal/55 dark:text-ivory/55 animate-pulse">正在載入新標點和合本經文 (${zhRef})…</span>
+            </div>
+            <p class="text-sm font-medium season-text pt-1">${isGospel ? '這是上主的福音。' : '這是上主的道。'}</p>
+          </div>
+          <div class="p-3.5 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+            <span class="inline-block text-xs font-ui font-bold season-text mb-0.5">全體</span>
+            <p class="font-medium text-charcoal dark:text-ivory">${isGospel ? '願讚美歸於主基督。' : '感謝上主。'}</p>
+          </div>
+        `;
+        return card;
+      }
+
+      function populateReadingVerses(card, verses, refStr) {
+        const container = card.querySelector('.reading-verses');
+        if (!verses || verses.length === 0) {
+          container.innerHTML = `<span class="text-sm font-sansTC">暫時無法載入經文，請點擊上方 <a href="${bibleGatewayUrl(refStr)}" target="_blank" rel="noopener noreferrer" class="season-text underline">BibleGateway 和合本</a> 閱讀。</span>`;
+          return;
+        }
+
+        const LIMIT = 10;
+        const hasMore = verses.length > LIMIT;
+        let expanded = false;
+
+        const renderText = (list) => list.map((v) => `<span class="v-num">${v.verse}</span>${v.text}`).join(' ');
+
+        const update = () => {
+          const slice = expanded ? verses : verses.slice(0, LIMIT);
+          container.innerHTML = `<p>${renderText(slice)}${!expanded && hasMore ? ' …' : ''}</p>` + (hasMore ? `
+            <button type="button" class="btn-expand-reading mt-3 px-3.5 py-1.5 rounded-xl text-xs font-ui font-medium border border-charcoal/15 dark:border-ivory/15 hover:bg-charcoal/5 dark:hover:bg-ivory/10 transition">
+              ${expanded ? '收合經文' : `展開完整經文（共 ${verses.length} 節）`}
+            </button>
+          ` : '');
+          const btn = container.querySelector('.btn-expand-reading');
+          if (btn) {
+            btn.addEventListener('click', () => {
+              expanded = !expanded;
+              update();
+            });
+          }
+        };
+        update();
+      }
+
+      // =========================================================================
+      // 8. LOAD & RENDER A SPECIFIC DAY
+      // =========================================================================
+      async function renderDay(index) {
+        currentDayIndex = index;
+        const day = DAYS[index];
+        const weekInfo = WEEKS[day.week];
+
+        // 1. Update seasonal theme color
+        document.documentElement.setAttribute('data-season', weekInfo.season);
+
+        // 2. Update header & cover
+        document.getElementById('header-week-label').textContent = weekInfo.label;
+        document.getElementById('header-date-label').textContent = `2026年${day.m}月${day.d}日（${day.wd}）`;
+        document.getElementById('header-day-title').textContent = day.title;
+        document.getElementById('header-theme-pill').textContent = `主題：${weekInfo.theme}`;
+
+        // 3. Render Opening & Response Hymns
+        renderHymnCard('opening-hymn-container', day.hymn1, '1. 進堂聖詩 · Opening Hymn', 'video-hymn-1');
+        renderHymnCard('response-hymn-container', day.hymn2, '1. 回應聖詩 · Response Hymn', 'video-hymn-2');
+
+        // 4. Render Advent Wreath & Candle Prayer
+        document.getElementById('candle-subtitle').textContent = weekInfo.candleSubtitle;
+        document.getElementById('wreath-caption').textContent = weekInfo.candleCaption;
+        renderAdventWreath(weekInfo.candles);
+
+        document.getElementById('candle-prayer-block').innerHTML = `
+          <div class="space-y-1.5">
+            <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+            <p>願讚美歸與創造光明，普照大地的主。</p>
+          </div>
+          <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+            <span class="inline-block text-xs font-ui font-bold season-text mb-1">會眾</span>
+            <p class="font-medium text-charcoal dark:text-ivory">祂的慈愛永遠長存。</p>
+          </div>
+          <div class="space-y-1.5">
+            <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-ui font-medium season-soft-bg season-text">主禮</span>
+            <p>${weekInfo.candlePrayer}</p>
+          </div>
+          <div class="p-4 rounded-2xl border-l-4 season-border season-soft-bg shadow-sm">
+            <span class="inline-block text-xs font-ui font-bold season-text mb-1">會眾</span>
+            <p class="font-medium text-charcoal dark:text-ivory">願<span data-term="god">上帝</span>永受讚美。</p>
+          </div>
+        `;
+
+        // 5. Render Weekly Collect
+        document.getElementById('collect-title').textContent = weekInfo.collectTitle;
+        document.getElementById('collect-text').innerHTML = weekInfo.collect;
+
+        // 6. Render Daily Reflection Questions
+        document.getElementById('reflection-questions').innerHTML = day.q.map((item) => `<li>${item}</li>`).join('');
+
+        // 7. Update Date Strip Active Pill
+        updateDateStripActive();
+
+        // 8. Render Daily Scripture Readings (Track A: BCW or Track B: RCL)
+        await renderScripturesForDay(day);
+
+        // 9. Re-apply SKH/Catholic terminology to liturgical prayers only
+        applyTerminology();
+      }
+
+      async function renderScripturesForDay(day) {
+        const container = document.getElementById('scripture-container');
+        container.innerHTML = '';
+
+        // Update Track button styles
+        const btnBcw = document.getElementById('btn-track-bcw');
+        const btnRcl = document.getElementById('btn-track-rcl');
+        if (currentTrack === 'bcw') {
+          btnBcw.className = 'py-2 px-2.5 rounded-lg text-xs font-ui font-semibold season-bg text-white dark:text-obsidian shadow-sm transition';
+          btnRcl.className = 'py-2 px-2.5 rounded-lg text-xs font-ui font-medium text-charcoal/70 dark:text-ivory/70 hover:text-charcoal dark:hover:text-ivory transition';
+        } else {
+          btnRcl.className = 'py-2 px-2.5 rounded-lg text-xs font-ui font-semibold season-bg text-white dark:text-obsidian shadow-sm transition';
+          btnBcw.className = 'py-2 px-2.5 rounded-lg text-xs font-ui font-medium text-charcoal/70 dark:text-ivory/70 hover:text-charcoal dark:hover:text-ivory transition';
+        }
+
+        const trackData = currentTrack === 'bcw' ? day.bcw : day.rcl;
+        const tasks = [];
+
+        // 1. Psalm / Canticle (Responsive 領/應)
+        if (trackData.psalm) {
+          const extraNote = currentTrack === 'bcw'
+            ? `晨禱另配詩篇：${formatChineseRef(trackData.psalm2)} ｜ 晚禱詩篇參考：詩篇 ${trackData.eve}`
+            : 'RCL 每日詩篇／頌歌';
+          const psalmCard = createPsalmCardSkeleton('1. 答唱詠', trackData.psalm, extraNote);
+          container.appendChild(psalmCard);
+          tasks.push(
+            fetchPassageVerses(trackData.psalm)
+              .then((verses) => populatePsalmResponsive(psalmCard, verses, trackData.psalm))
+              .catch(() => populatePsalmResponsive(psalmCard, [], trackData.psalm))
+          );
+        }
+
+        // 2. Old Testament
+        if (trackData.ot) {
+          const otCard = createReadingCardSkeleton('2. 舊約經課', trackData.ot, false);
+          container.appendChild(otCard);
+          tasks.push(
+            fetchPassageVerses(trackData.ot)
+              .then((verses) => populateReadingVerses(otCard, verses, trackData.ot))
+              .catch(() => populateReadingVerses(otCard, [], trackData.ot))
+          );
+        }
+
+        // 3. Epistle / NT
+        if (trackData.nt) {
+          const ntCard = createReadingCardSkeleton('3. 新約／書信經課', trackData.nt, false);
+          container.appendChild(ntCard);
+          tasks.push(
+            fetchPassageVerses(trackData.nt)
+              .then((verses) => populateReadingVerses(ntCard, verses, trackData.nt))
+              .catch(() => populateReadingVerses(ntCard, [], trackData.nt))
+          );
+        }
+
+        // 4. Gospel
+        if (trackData.gospel) {
+          const num = trackData.nt ? '4' : '3';
+          const gospelCard = createReadingCardSkeleton(`${num}. 福音經課`, trackData.gospel, true);
+          container.appendChild(gospelCard);
+          tasks.push(
+            fetchPassageVerses(trackData.gospel)
+              .then((verses) => populateReadingVerses(gospelCard, verses, trackData.gospel))
+              .catch(() => populateReadingVerses(gospelCard, [], trackData.gospel))
+          );
+        }
+
+        applyTerminology();
+        await Promise.allSettled(tasks);
+      }
+
+      // =========================================================================
+      // 9. DATE STRIP & CALENDAR MODAL
+      // =========================================================================
+      function dotColorClass(week) {
+        if (week === 3) return 'bg-advent-rose dark:bg-advent-roseDark';
+        if (week === 'eve' || week === 'xmas') return 'bg-advent-gold dark:bg-advent-warmGold';
+        return 'bg-advent-purple dark:bg-advent-violet';
+      }
+
+      function buildDateStrip() {
+        const strip = document.getElementById('date-strip');
+        strip.innerHTML = DAYS.map((day, idx) => {
+          const isToday = idx === localTodayIndex;
+          return `
+            <button
+              type="button"
+              data-day-idx="${idx}"
+              class="date-pill relative shrink-0 flex flex-col items-center justify-center min-w-[54px] px-2 py-1.5 rounded-xl border text-xs font-ui transition active:scale-95"
+            >
+              ${isToday ? `<span class="absolute -top-1 -right-1 px-1 rounded-full bg-emerald-600 text-white text-[9px] font-bold leading-tight">今</span>` : ''}
+              <span class="text-[10px] opacity-70">${day.wd}</span>
+              <span class="font-semibold">${day.m}/${day.d}</span>
+              <span class="w-1.5 h-1.5 rounded-full mt-0.5 ${dotColorClass(day.week)}"></span>
+            </button>
+          `;
+        }).join('');
+
+        strip.querySelectorAll('.date-pill').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = parseInt(btn.getAttribute('data-day-idx'), 10);
+            renderDay(idx);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        });
+      }
+
+      function updateDateStripActive() {
+        const strip = document.getElementById('date-strip');
+        const pills = strip.querySelectorAll('.date-pill');
+        pills.forEach((pill, idx) => {
+          if (idx === currentDayIndex) {
+            pill.classList.add('season-bg', 'text-white', 'dark:text-obsidian', 'border-transparent', 'shadow-sm');
+            pill.classList.remove('bg-white/80', 'dark:bg-obsidianCard', 'border-charcoal/10', 'dark:border-ivory/10', 'text-charcoal/80', 'dark:text-ivory/80');
+            pill.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+          } else {
+            pill.classList.remove('season-bg', 'text-white', 'dark:text-obsidian', 'border-transparent', 'shadow-sm');
+            pill.classList.add('bg-white/80', 'dark:bg-obsidianCard', 'border-charcoal/10', 'dark:border-ivory/10', 'text-charcoal/80', 'dark:text-ivory/80');
+          }
+        });
+      }
+
+      function buildCalendarModal() {
+        const body = document.getElementById('calendar-grid-body');
+        const groups = [
+          { title: '將臨期第一週（醒寤）', filter: (d) => d.week === 1 },
+          { title: '將臨期第二週（悔改）', filter: (d) => d.week === 2 },
+          { title: '將臨期第三週（喜樂）', filter: (d) => d.week === 3 },
+          { title: '將臨期第四週（以馬內利）', filter: (d) => d.week === 4 },
+          { title: '聖誕前夕與救主聖誕日', filter: (d) => d.week === 'eve' || d.week === 'xmas' }
+        ];
+
+        body.innerHTML = groups.map((g) => {
+          const items = DAYS.map((d, idx) => ({ d, idx })).filter((x) => g.filter(x.d));
+          return `
+            <div class="space-y-2">
+              <p class="text-xs font-ui font-semibold text-charcoal/65 dark:text-ivory/65">${g.title}</p>
+              <div class="grid grid-cols-4 gap-2">
+                ${items.map(({ d, idx }) => `
+                  <button
+                    type="button"
+                    data-cal-idx="${idx}"
+                    class="relative p-2 rounded-xl border text-center text-xs font-ui transition hover:border-advent-gold ${idx === currentDayIndex ? 'season-bg text-white dark:text-obsidian border-transparent font-bold' : 'bg-white dark:bg-obsidian border-charcoal/10 dark:border-ivory/10'}"
+                  >
+                    ${idx === localTodayIndex ? `<span class="absolute -top-1 -right-1 px-1 rounded-full bg-emerald-600 text-white text-[9px]">今</span>` : ''}
+                    <div class="text-[10px] opacity-70">${d.wd}</div>
+                    <div>${d.m}月${d.d}日</div>
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        body.querySelectorAll('[data-cal-idx]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = parseInt(btn.getAttribute('data-cal-idx'), 10);
+            closeCalendar();
+            renderDay(idx);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        });
+      }
+
+      const calModal = document.getElementById('calendar-modal');
+      function openCalendar() {
+        buildCalendarModal();
+        calModal.classList.remove('hidden');
+        calModal.classList.add('flex');
+      }
+      function closeCalendar() {
+        calModal.classList.add('hidden');
+        calModal.classList.remove('flex');
+      }
+
+      // =========================================================================
+      // 10. DEVICE LOCAL TIME DETECTION & INITIALIZATION
+      // =========================================================================
+      function detectLocalDateAndInit() {
+        const now = new Date();
+        const m = now.getMonth() + 1; // 1..12
+        const d = now.getDate();      // 1..31
+        const statusEl = document.getElementById('local-time-status');
+
+        const foundIdx = DAYS.findIndex((item) => item.m === m && item.d === d);
+        if (foundIdx !== -1) {
+          localTodayIndex = foundIdx;
+          currentDayIndex = foundIdx;
+          statusEl.textContent = `裝置時間：${m}月${d}日 · 已自動切換至今日靈修`;
+        } else {
+          localTodayIndex = -1;
+          currentDayIndex = 0; // Default to Nov 29
+          statusEl.textContent = `裝置時間：${m}月${d}日 · 非將臨期，已預設為 11月29日（可手動切換）`;
+        }
+
+        buildDateStrip();
+        renderDay(currentDayIndex);
+      }
+
+      // =========================================================================
+      // 11. EVENT LISTENERS (Controls, Timer, Wreath, Scroll-Spy)
+      // =========================================================================
+      document.getElementById('btn-open-calendar').addEventListener('click', openCalendar);
+      document.getElementById('btn-close-calendar').addEventListener('click', closeCalendar);
+      calModal.addEventListener('click', (e) => { if (e.target === calModal) closeCalendar(); });
+
+      document.getElementById('btn-jump-today').addEventListener('click', () => {
+        const target = localTodayIndex !== -1 ? localTodayIndex : 0;
+        renderDay(target);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Track Switcher
+      document.getElementById('btn-track-bcw').addEventListener('click', () => {
+        if (currentTrack !== 'bcw') {
+          currentTrack = 'bcw';
+          renderScripturesForDay(DAYS[currentDayIndex]);
+        }
+      });
+      document.getElementById('btn-track-rcl').addEventListener('click', () => {
+        if (currentTrack !== 'rcl') {
+          currentTrack = 'rcl';
+          renderScripturesForDay(DAYS[currentDayIndex]);
+        }
+      });
+
+      // Advent Wreath Tap-to-Light
+      document.getElementById('wreath-trigger').addEventListener('click', () => {
+        isWreathLit = !isWreathLit;
+        const weekInfo = WEEKS[DAYS[currentDayIndex].week];
+        renderAdventWreath(weekInfo.candles);
+      });
+
+      // Dark Mode Toggle
+      const htmlEl = document.documentElement;
+      const iconSun = document.getElementById('icon-sun');
+      const iconMoon = document.getElementById('icon-moon');
+      document.getElementById('btn-theme-toggle').addEventListener('click', () => {
+        const isDark = !htmlEl.classList.contains('dark');
+        htmlEl.classList.toggle('dark', isDark);
+        iconSun.classList.toggle('hidden', !isDark);
+        iconMoon.classList.toggle('hidden', isDark);
+      });
+
+      // Font Size Adjuster
+      function updateFontScale() {
+        document.documentElement.style.setProperty('--liturgy-font-scale', fontScale.toFixed(2));
+      }
+      document.getElementById('btn-font-dec').addEventListener('click', () => {
+        fontScale = Math.max(0.85, fontScale - 0.1);
+        updateFontScale();
+      });
+      document.getElementById('btn-font-inc').addEventListener('click', () => {
+        fontScale = Math.min(1.35, fontScale + 0.1);
+        updateFontScale();
+      });
+
+      // Terminology Switcher (SKH <-> Catholic)
+      const btnTerm = document.getElementById('btn-term-toggle');
+      btnTerm.addEventListener('click', () => {
+        isCatholic = !isCatholic;
+        btnTerm.textContent = isCatholic ? '天主教' : '聖公會/新教';
+        applyTerminology();
+      });
+
+      // 2-Minute Silent Reflection Timer
+      const timerDisplay = document.getElementById('timer-display');
+      const timerStatus = document.getElementById('timer-status');
+      const btnTimerToggle = document.getElementById('btn-timer-toggle');
+      const btnTimerReset = document.getElementById('btn-timer-reset');
+
+      function renderTimer() {
+        const mins = String(Math.floor(timerSeconds / 60)).padStart(2, '0');
+        const secs = String(timerSeconds % 60).padStart(2, '0');
+        timerDisplay.textContent = `${mins}:${secs}`;
+      }
+      function stopTimer() {
+        if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+      }
+
+      btnTimerToggle.addEventListener('click', () => {
+        if (timerInterval) {
+          stopTimer();
+          btnTimerToggle.textContent = '繼續靜默';
+        } else {
+          if (timerSeconds <= 0) timerSeconds = 120;
+          timerStatus.classList.add('hidden');
+          btnTimerToggle.textContent = '暫停';
+          timerInterval = setInterval(() => {
+            timerSeconds--;
+            renderTimer();
+            if (timerSeconds <= 0) {
+              stopTimer();
+              btnTimerToggle.textContent = '重新開始';
+              timerStatus.classList.remove('hidden');
+            }
+          }, 1000);
+        }
+      });
+
+      btnTimerReset.addEventListener('click', () => {
+        stopTimer();
+        timerSeconds = 120;
+        renderTimer();
+        timerStatus.classList.add('hidden');
+        btnTimerToggle.textContent = '開始靜默';
+      });
+
+      // Bottom 5-Section Scroll-Spy
+      const sections = Array.from(document.querySelectorAll('section[id]'));
+      const navPills = Array.from(document.querySelectorAll('.nav-pill'));
+      function setActiveNav(id) {
+        navPills.forEach((pill) => {
+          const active = pill.getAttribute('data-nav') === id;
+          if (active) {
+            pill.classList.add('season-bg', 'text-white', 'dark:text-obsidian', 'shadow-sm');
+            pill.classList.remove('text-charcoal/70', 'dark:text-ivory/70');
+          } else {
+            pill.classList.remove('season-bg', 'text-white', 'dark:text-obsidian', 'shadow-sm');
+            pill.classList.add('text-charcoal/70', 'dark:text-ivory/70');
+          }
+        });
+      }
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) setActiveNav(entry.target.id);
+          });
+        },
+        { rootMargin: '-25% 0px -60% 0px', threshold: 0.05 }
+      );
+      sections.forEach((sec) => observer.observe(sec));
+      setActiveNav('sec-1');
+
+      // Start Application
+      detectLocalDateAndInit();
+    })();
+  </script>
+</body>
+</html>
